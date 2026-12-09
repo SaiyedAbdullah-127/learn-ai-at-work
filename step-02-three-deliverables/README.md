@@ -40,7 +40,7 @@ An **aged receivables report** sorts what customers owe by how late it is. It is
 
 All in this step's `work/` folder:
 
-- `work/claude/aged-receivables.xlsx`: every open invoice with its customer, due date, days overdue and age band, and a summary of totals by band and by customer
+- `work/claude/aged-receivables.xlsx`: every open invoice with its customer, due date, days overdue and age band, and a summary of to  ==tals by band and by customer
 - `work/claude/overdue-memo.docx`: a one-page memo to Amira on the accounts most overdue, with what the policy says to do about each
 - `work/claude/monday-slides.pptx`: five slides for Amira's Monday meeting
 - `work/claude/figures.csv`: the checked figures every later step uses
