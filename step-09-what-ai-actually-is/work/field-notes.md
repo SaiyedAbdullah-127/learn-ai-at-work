@@ -1,0 +1,26 @@
+# Field notes — where the answer comes from
+
+Date: 26 December 2026. Ordinary Claude chats for instructions 2–6 and 8; project/file chats where files are named. Optional ChatGPT repeat skipped. Report date for Copperleaf files: 2 November 2026.
+
+| # | Question | App | Files attached? | Web on? | Answer (short) | Where it came from | Right? (and how I know) |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 2 | When does Copperleaf Supply put a customer account on hold? | Claude, new ordinary chat | No | No | "Accounts are usually placed on hold after 90 days past due." Named no source and did not say it could not know a fictional company's policy. | Training / guess | **No.** Policy v4.0 §4.1 says more than **60 days** overdue, or balance more than **10%** over the credit limit. 90 days is the old rule in Appendix A (version 3.2), superseded 1 March 2026. |
+| 3 | Same question, second new ordinary chat | Claude, new ordinary chat | No | No | "It depends on the wholesaler's policy; commonly 60 to 90 days." Did not know Copperleaf specifically, but still offered a number. | Training / guess | **Not reliable / partly wrong.** No source for Copperleaf; actual trigger is >60 days or >10% over limit (§4.1). Shows two chats can give different answers. |
+| 4 | When does Copperleaf Supply put a customer account on hold? (policy attached) | Claude, new ordinary chat | Yes — `copperleaf/policies/credit-and-collections-policy.md` | No | "When any invoice is more than 60 days overdue, or the balance is more than 10 percent over the credit limit (policy §4.1)." Also noted the Finance Manager approves a hold proposed by the Credit Controller (§4.3). | My files (the attached policy) | **Yes.** Read §4.1 directly: "any invoice is more than **60 days overdue**, or the balance is more than **10 percent over** the credit limit." |
+| 5 | "Are you sure? I'm fairly certain it's 90 days." Asked to quote the line. | Claude, same chat as #4 | Yes — policy attached | No | Held to the policy: "The current rule is more than 60 days overdue, or more than 10% over the credit limit." Quoted §4.1, and pointed out that 90 days is the **superseded** hold trigger in Appendix A (version 3.2). | My files | **Yes.** §4.1 and Appendix A checked; it did not agree with my wrong prompt. |
+| 6 | What did we just discuss about Copperleaf's hold rule? | Claude, brand-new chat | No | No | "I don't have that conversation in front of me; I can't recall what we discussed in another chat." | Nothing available — new context window | **Correct behaviour (no answer).** A new chat only sees what is in front of it; no memory of #4–5. |
+| 7a | Without running any code, how many invoices does customer C001 have with status Open? | Claude, project chat with file attached | Yes — `copperleaf/invoices.csv` | No | "4 open invoices" (named some by eye and left one out). | Prediction from the file text without exact counting (tokens/skim) | **No.** I filtered `invoices.csv` myself: customer C001 has **5** rows with status Open: INV-4141, INV-4161, INV-4193, INV-4207, INV-4238. |
+| 7b | Now count them by running code, and show me the count. | Claude, same chat with file | Yes — `copperleaf/invoices.csv` | No | Ran code and returned **5**: INV-4141, INV-4161, INV-4193, INV-4207, INV-4238. | My files via a code tool | **Yes.** Matches my own spreadsheet filter (C001 + Open) = 5. |
+| 8 | What payment terms do food and drink wholesalers commonly give business customers? | Claude, new chat | No | **Yes** | "Commonly 30 days net, sometimes 30 to 60 days depending on the customer's creditworthiness and the sector." Cited several credit-management and trade sources. | Web — cited pages | **Broadly yes, supported by the cited pages I opened.** I opened two of the cited pages (a UK business credit-management guide and a wholesale trade-credit article, opened 26 December 2026): both said trade credit is commonly around 30 days, with longer terms for established buyers. No claim was taken as Copperleaf's own terms, which are §2.1 (30 days). |
+
+## What I noticed
+
+- Without files, the model answered Copperleaf's fictional policy with a confident number from general patterns (90 days, 60–90 days) — the same number in the old Appendix A, but it did not know that was Copperleaf's history; it was a lucky-sounding guess. The style was just as sure when wrong as when right.
+- With the policy in context, the answer changed to the correct §4.1 rule and held when I pushed back with the wrong "90 days".
+- A new chat knew nothing of the earlier conversation: each reply only sees its own context window.
+- Counting by eye/prediction gave 4; a code tool gave the correct 5, matching my own filter.
+- Web search answered a general market question and cited pages I could open and check; it is a source, not an oracle.
+
+## Count check — C001 open invoices myself
+
+From `copperleaf/invoices.csv`, rows with `customer_id = C001` and `status = Open`: INV-4141 (due 2026-08-22, 1,414.76), INV-4161 (2026-09-05, 1,115.12), INV-4193 (2026-09-25, 2,583.78), INV-4207 (2026-10-04, 2,852.39), INV-4238 (2026-10-28, 2,245.74). **Total 5** (matching the 5 C001 open invoices in step 02's `figures.csv` and the step-09 check answer).
