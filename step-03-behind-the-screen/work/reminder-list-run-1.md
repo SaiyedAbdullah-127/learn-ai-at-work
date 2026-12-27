@@ -23,6 +23,6 @@ Source files: `step-02-three-deliverables/work/claude/figures.csv` (report date 
 
 - **INV-4199, Brickyard Bistro (1,084.06, 33 days past due date):** status Disputed. Reminders stop until the dispute is settled (§6.2); never send a reminder for a disputed invoice (§5.2).
 - **Paid or cleared invoices:** all invoices settled by matched week-44 payments, and the resolved exceptions that cleared INV-4242, INV-4197 and INV-4256, are excluded. INV-4247 is part-paid (50.50 open) and not yet due, so it is not on the list.
-- **Invoices under 7 days overdue** (for example INV-4237, INV-4238, INV-4242, INV-4245) are not yet due a reminder under §5.1.
+- **Invoices under 7 days overdue** (for example INV-4237, INV-4238, INV-4245) are not yet due a reminder under §5.1.
 
 **Draft only.** A person checks this list against the ledger before sending; no reminder may be sent automatically (§5.3). No customer was contacted and nothing was emailed.

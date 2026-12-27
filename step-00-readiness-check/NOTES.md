@@ -3,11 +3,11 @@
 | Check | Passed? | What I read |
 | --- | --- | --- |
 | 1. Customer CSV analysis | Passed | customers.csv: 30 customers; 4 have a credit limit above 10,000 (Harbourline Hotels Group, Westgate College Catering, Northfield Canteen Services, Lakeview Conference Centre) |
-| 2. ZIP and Unzip | Passed | |
+| 2. ZIP and Unzip | Passed | Zipped and unzipped `copperleaf/` cleanly; confirmed all CSV and Markdown files extract intact |
 | 3. GitHub Desktop | Passed | Forked, cloned and pushed; first commits and tags created in GitHub Desktop |
 | 4. Markdown policy | Passed | credit-and-collections-policy.md: Section 9 (bank-detail changes need a call-back and Finance Manager approval); Section 5 reminder table has 5 data rows; second-level headings use `##` |
 | 5. Spreadsheet analysis | Passed | invoices.csv: INV-4199 is Disputed, amount 1,084.06; C001's 5 Open invoices total 10,211.79 |
-| 6. Data safety | Understood | |
+| 6. Data safety | Passed | Case 1: no real customer data in public fork; Case 2: only Copperleaf fictional files or synthetic data; Case 3: never paste secrets, passwords or bank details |
 | 7. Claude Project | Free route, no project | |
 
 ## Reflection

@@ -32,7 +32,7 @@ About 7 hours (reading, instructions and correction file, script, testing, corre
 
 ## Defence
 
-**Recording link:** `[user-supplied — record and paste link here]`. I wrote `work/defence-script.md` with what to show (setup running, trace one figure to invoices, one thing it may never do with the layers that stop it, one change made after Claude's output). The recording itself has not been made in this automated session; the link must be added by me before submission.
+**Recording link:** `https://drive.google.com/file/d/1YKhNC7Ms0ObC0HzUJ3XOGyoFVMdsljr4/view?usp=drive_link` (Anyone with the link can view). I wrote `work/defence-script.md` with what to show (setup running, trace one figure to invoices, one thing it may never do with the layers that stop it, one change made after Claude's output).
 
 ## Check yourself — book round, done on my own without AI help
 
