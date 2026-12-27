@@ -2,7 +2,7 @@
 
 **Status:** script ready. The recording and its link are **user-supplied**; this file is not a substitute for the recorded video. Privacy check from `SUBMITTING.md`: show only Copperleaf's fictional files; no private chats, no passwords or keys, no real personal or account details; one clean window with notifications off.
 
-**Recording link (paste after recording):** `[user-supplied — record with a screen recorder, upload where the form allows, paste the share link here]`
+**Recording link:** `https://drive.google.com/file/d/1WcASw1NJ5SBPUO9hyviykHZZIuFz5em3/view?usp=sharing`
 
 ## What to show (about 4 minutes 30 seconds)
 
@@ -36,4 +36,4 @@
 - Only Copperleaf's fictional files and the learner's own notes; no real customer or personal data.
 - No API keys, passwords, tokens or account screens.
 - Close unrelated tabs, notifications and chats; show one clean window.
-- The recording is mine to make; the link above stays `[user-supplied]` until I record and upload it.
+- Recording link added above (`Anyone with the link can view`).

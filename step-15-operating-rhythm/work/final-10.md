@@ -8,7 +8,7 @@
 
 - Spot-checked rows against `figures.csv`:
   - `INV-4141` C001 Harbourline, amount_open **1,414.76**, due 2026-08-22, days_overdue **72** — agrees.
-  - `INV-4206` C005 Pocket Espresso Bar, **129.15**, due 2026-10-04, **29** — agrees.
+  - `INV-4206` C009 Pocket Espresso Bar, **129.15**, due 2026-10-04, **29** — agrees.
   - `INV-4234` C025 Fig & Honey Patisserie, **187.61**, due 2026-10-25, **8** — agrees.
 - Re-added the reminder list myself: 1,414.76 + 1,115.12 + 2,583.78 + 210.07 + 129.15 + 2,852.39 + 341.14 + 1,487.44 + 3,037.99 + 941.00 + 187.61 = **14,300.45**. Coming up: 202.72 + 2,245.74 + 521.27 = **2,969.73**. Total listed **17,270.18**.
 - Cross-check: non-disputed overdue in `figures.csv` is **17,765.64**; minus the paid-by-correction INV-4220 (495.46) = **17,270.18**. Agrees to the cent.

@@ -29,7 +29,7 @@ Moving to a standing responsibility (for example, a weekly "payments that need a
 
 ## Claims with a date
 
-- Product-specific facts change monthly, so every one here carries the date it was true and its source. **Claude can hold a project with files, standing instructions and sharing for a team (as used in this bootcamp on 2 November 2026; source: `step-03-behind-the-screen/work/desk-sheet.md` and `step-06-shared-worker/work/channel-map.md`).** No price, plan limit or availability claim is made; check the vendor's current page before buying anything.
+- Product-specific facts change monthly, so every one here carries the date it was true and its source. **Claude can hold a project with files and standing instructions (as used in this bootcamp on 2 November 2026; source: `step-03-behind-the-screen/work/desk-sheet.md` and `step-06-shared-worker/work/channel-map.md`).** No price, plan limit or availability claim is made; check the vendor's current page before buying anything.
 - The book's ladder and the Five Horizons are described as the Preface and Five Horizons pages state them (read 25 December 2026; source: `https://agentfactory.panaversity.org/preface/` and `/five-horizons/`).
 - Our own figures are dated 2 November 2026 and trace to `step-07-month-end-setup/work/month-end/october-report.md` and step 02's checked `figures.csv`.
 - On the free route, the weekly reminder run was done by hand in an ordinary chat and marked **simulated** on 2 November 2026 (source: `step-05-overnight-client-job/work/statement-pack/index.md`).

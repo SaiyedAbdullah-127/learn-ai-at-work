@@ -38,7 +38,7 @@ Skipped. No ChatGPT run, no ChatGPT column or comparison; the optional work earn
 
 ## Defence
 
-**Recording link:** `[user-supplied — record and paste link here]`. I wrote `work/defence-script.md` with what to show (the map; trace one row to the file it names; explain one thing Copperleaf must own and how the setup keeps it owned; show one change made to what the AI drafted). The recording itself has not been made in this automated session; the link must be added by me before submission. Privacy checklist: only Copperleaf's fictional files, no private chats, secrets or real account details, one clean window.
+**Recording link:** `https://drive.google.com/file/d/1WcASw1NJ5SBPUO9hyviykHZZIuFz5em3/view?usp=sharing` (Anyone with the link can view). I wrote `work/defence-script.md` with what to show (the map; trace one row to the file it names; explain one thing Copperleaf must own and how the setup keeps it owned; show one change made to what the AI drafted). Privacy checklist: only Copperleaf's fictional files, no private chats, secrets or real account details, one clean window.
 
 ## Hours
 
