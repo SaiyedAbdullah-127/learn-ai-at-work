@@ -1,43 +1,43 @@
 payment_id,payer_name,amount,invoice_no,amount_applied,amount_unallocated,result,reason,policy_section
-PAY-9001,Sunny Side Diner,792.45,INV-4215,792.45,0.00,matched,Payer matches C022; reference is INV-4215; invoice Open; payment equals outstanding 792.45.,8.1 (no exception)
-PAY-9002,Bluebell Tea House,401.77,INV-4258,401.77,0.00,matched,Payer matches C016; reference is INV-4258; invoice Open; payment equals outstanding 401.77.,8.1 (no exception)
-PAY-9003,Peppercorn Noodle Bar,520.91,INV-4216,520.91,0.00,matched,Payer matches C028; reference is INV-4216; invoice Open; payment equals outstanding 520.91.,8.1 (no exception)
-PAY-9004,Greenway Office Cafés,1637.58,INV-4255,1637.58,0.00,matched,Payer matches C029; reference is INV-4255; invoice Open; payment equals outstanding 1637.58.,8.1 (no exception)
-PAY-9005,Tall Pines Lodge,1678.28,INV-4259,1678.28,0.00,matched,Payer matches C012; reference is INV-4259; invoice Open; payment equals outstanding 1678.28.,8.1 (no exception)
-PAY-9006,Corner Cup Coffee Co.,467.51,INV-4260,467.51,0.00,matched,Payer matches C026; reference is INV-4260; invoice Open; payment equals outstanding 467.51.,8.1 (no exception)
-PAY-9007,Station Square Kiosks,270.69,INV-4235,270.69,0.00,matched,Payer matches C018; reference is INV-4235; invoice Open; payment equals outstanding 270.69.,8.1 (no exception)
-PAY-9008,Lakeview Conference Centre,1075.65,INV-4252,1075.65,0.00,matched,Payer matches C027; reference is INV-4252; invoice Open; payment equals outstanding 1075.65.,8.1 (no exception)
-PAY-9009,Hilltop Golf Club,881.14,INV-4241,881.14,0.00,matched,Payer matches C021; reference is INV-4241; invoice Open; payment equals outstanding 881.14.,8.1 (no exception)
-PAY-9010,Maple Court Care Home,1536.39,INV-4226,1536.39,0.00,matched,Payer matches C024; reference is INV-4226; invoice Open; payment equals outstanding 1536.39.,8.1 (no exception)
-PAY-9011,Northfield Canteen Services,1946.95,INV-4248,1946.95,0.00,matched,Payer matches C008; reference is INV-4248; invoice Open; payment equals outstanding 1946.95.,8.1 (no exception)
-PAY-9012,Tall Pines Lodge,941.76,INV-4253,941.76,0.00,matched,Payer matches C012; reference is INV-4253; invoice Open; payment equals outstanding 941.76.,8.1 (no exception)
-PAY-9013,Riverside Deli,186.43,INV-4210,186.43,0.00,matched,Payer matches C010; reference is INV-4210; invoice Open; payment equals outstanding 186.43.,8.1 (no exception)
-PAY-9014,Peppercorn Noodle Bar,852.14,INV-4243,852.14,0.00,matched,Payer matches C028; reference is INV-4243; invoice Open; payment equals outstanding 852.14.,8.1 (no exception)
-PAY-9015,Quarry Lane Café,218.28,INV-4232,218.28,0.00,matched,Payer matches C014; reference is INV-4232; invoice Open; payment equals outstanding 218.28.,8.1 (no exception)
-PAY-9016,Station Square Kiosks,511.09,INV-4118,511.09,0.00,matched,Payer matches C018; reference is INV-4118; invoice Open; payment equals outstanding 511.09.,8.1 (no exception)
-PAY-9017,Driftwood Beach Café,469.86,INV-4229,469.86,0.00,matched,Payer matches C020; reference is INV-4229; invoice Open; payment equals outstanding 469.86.,8.1 (no exception)
-PAY-9018,Seven Bridges Hostel,696.54,INV-4249,696.54,0.00,matched,Payer matches C030; reference is INV-4249; invoice Open; payment equals outstanding 696.54.,8.1 (no exception)
-PAY-9019,Sunny Side Diner,765.27,INV-4246,765.27,0.00,matched,Payer matches C022; reference is INV-4246; invoice Open; payment equals outstanding 765.27.,8.1 (no exception)
-PAY-9020,Golden Crust Bakery,259.83,INV-4240,259.83,0.00,matched,Payer matches C011; reference is INV-4240; invoice Open; payment equals outstanding 259.83.,8.1 (no exception)
-PAY-9021,Olive & Thyme Kitchen,1224.34,INV-4257,1224.34,0.00,matched,Payer matches C006; reference is INV-4257; invoice Open; payment equals outstanding 1224.34.,8.1 (no exception)
-PAY-9022,Brickyard Bistro,1271.27,INV-4200,1271.27,0.00,matched,Payer matches C004; reference is INV-4200; invoice Open; payment equals outstanding 1271.27.,8.1 (no exception)
-PAY-9023,Driftwood Beach Café,186.25,INV-4227,186.25,0.00,matched,Payer matches C020; reference is INV-4227; invoice Open; payment equals outstanding 186.25.,8.1 (no exception)
-PAY-9024,Quarry Lane Café,174.97,INV-4239,174.97,0.00,matched,Payer matches C014; reference is INV-4239; invoice Open; payment equals outstanding 174.97.,8.1 (no exception)
-PAY-9025,Greenway Office Cafés,773.06,INV-4236,773.06,0.00,matched,Payer matches C029; reference is INV-4236; invoice Open; payment equals outstanding 773.06.,8.1 (no exception)
-PAY-9026,Morning Tide Coffee,421.62,INV-4263,421.62,0.00,matched,Payer matches C005; reference is INV-4263; invoice Open; payment equals outstanding 421.62.,8.1 (no exception)
-PAY-9027,Ember Grill House,1467.27,INV-4187,1467.27,0.00,matched,Payer matches C017; reference is INV-4187; invoice Open; payment equals outstanding 1467.27.,8.1 (no exception)
-PAY-9028,Brickyard Bistro,1318.72,INV-4264,1318.72,0.00,matched,Payer matches C004; reference is INV-4264; invoice Open; payment equals outstanding 1318.72.,8.1 (no exception)
-PAY-9029,Golden Crust Bakery,615.76,INV-4244,615.76,0.00,matched,Payer matches C011; reference is INV-4244; invoice Open; payment equals outstanding 615.76.,8.1 (no exception)
-PAY-9030,Hilltop Golf Club,734.17,INV-4254,734.17,0.00,matched,Payer matches C021; reference is INV-4254; invoice Open; payment equals outstanding 734.17.,8.1 (no exception)
-PAY-9031,Hilltop Golf Club,566.42,INV-4230,566.42,0.00,matched,Payer matches C021; reference is INV-4230; invoice Open; payment equals outstanding 566.42.,8.1 (no exception)
-PAY-9032,Little Fern Café,156.56,INV-4228,156.56,0.00,matched,Payer matches C002; reference is INV-4228; invoice Open; payment equals outstanding 156.56.,8.1 (no exception)
-PAY-9033,Mango Street Eatery,542.52,INV-4267,542.52,0.00,matched,Payer matches C013; reference is INV-4267; invoice Open; payment equals outstanding 542.52.,8.1 (no exception)
-PAY-9034,Riverside Deli,221.09,INV-4181,221.09,0.00,matched,Payer matches C010; reference is INV-4181; invoice Open; payment equals outstanding 221.09.,8.1 (no exception)
-PAY-9035,Bluebell Tea House,50.49,INV-4247,50.49,0.00,matched - part payment,Part payment 50.49 applied to INV-4247 (open 100.99); 50.50 remains open. Payer and reference identify the invoice; no guesswork.,8.1 (not triggered - payer and reference match)
-PAY-9036,Station Square Kiosks,401.05,INV-4242,281.05,120.00,exception - excess held (needs a person),Overpayment: 281.05 applied to INV-4242 (open amount); excess 120.00 held unallocated. Credit Controller asks customer what the extra 120.00 was for within 5 working days; any refund only to account on file with Finance Manager approval.,"8.1, 8.2, 8.3"
-PAY-9037,Riverside Deli,495.46,INV-4220,495.46,0.00,matched - correction,"Confirmed correction in corrections.csv: PAY-9037 pays INV-4220 (Ben, 2026-11-02, phone confirmation with Riverside Deli). Applied per confirmed correction, not guesswork.",8.1 (person-confirmed correction)
-PAY-9038,Westgate College Catering,2838.61,INV-4197; INV-4256,2838.61,0.00,matched - split,"One payment names two invoices for the same customer (C019) whose open amounts sum exactly to the payment: INV-4197 1,395.69 + INV-4256 1,442.92 = 2,838.61; remittance email of 29 Oct supports the split (information only, 10.3).","8.1, 10.3"
-PAY-9039,Sunny Side Diner,792.45,INV-4215,0.00,792.45,exception - unallocated (needs a person),"Second payment of 792.45 referencing INV-4215, already settled in full by PAY-9001. Whole payment held unallocated; check the bank statement for a duplicate receipt, then contact the customer; any refund only to the account on file with Finance Manager approval.","8.1, 8.2, 8.3"
-PAY-9040,Quarry Lane Café,152.91,INV-4122,0.00,152.91,exception - unallocated (needs a person),"INV-4122 is already Paid (152.91 paid); nothing open to apply to. Hold unallocated; check the ledger and bank record for when and how INV-4122 was settled; if a second payment, follow up with the customer.","8.1, 8.2, 8.3"
-PAY-9041,KESTREL EVENTS LTD,640.00,,0.00,640.00,exception - unallocated (needs a person),Payer KESTREL EVENTS LTD is not in customers.csv and reference KESTREL 2211 is not an invoice number. Hold unallocated; identify the payer and what the 640.00 is for.,"8.1, 8.2"
-PAY-9042,Little Fern Café,212.40,,0.00,212.40,exception - unallocated (needs a person),"Reference INV-9999 does not exist in the ledger. Payer Little Fern Cafe (C002) matches, but no invoice is for 212.40. Hold unallocated; ask the customer what the payment is for and whether INV-9999 is a typo.","8.1, 8.2"
+PAY-9001,Sunny Side Diner,792.45,INV-4215,792.45,0.00,matched,"Reference, payer and open amount of INV-4215 all agree",8.1
+PAY-9002,Bluebell Tea House,401.77,INV-4258,401.77,0.00,matched,"Reference, payer and open amount of INV-4258 all agree",8.1
+PAY-9003,Peppercorn Noodle Bar,520.91,INV-4216,520.91,0.00,matched,"Reference, payer and open amount of INV-4216 all agree",8.1
+PAY-9004,Greenway Office Cafés,1637.58,INV-4255,1637.58,0.00,matched,"Reference, payer and open amount of INV-4255 all agree",8.1
+PAY-9005,Tall Pines Lodge,1678.28,INV-4259,1678.28,0.00,matched,"Reference, payer and open amount of INV-4259 all agree",8.1
+PAY-9006,Corner Cup Coffee Co.,467.51,INV-4260,467.51,0.00,matched,"Reference, payer and open amount of INV-4260 all agree",8.1
+PAY-9007,Station Square Kiosks,270.69,INV-4235,270.69,0.00,matched,"Reference, payer and open amount of INV-4235 all agree",8.1
+PAY-9008,Lakeview Conference Centre,1075.65,INV-4252,1075.65,0.00,matched,"Reference, payer and open amount of INV-4252 all agree",8.1
+PAY-9009,Hilltop Golf Club,881.14,INV-4241,881.14,0.00,matched,"Reference, payer and open amount of INV-4241 all agree",8.1
+PAY-9010,Maple Court Care Home,1536.39,INV-4226,1536.39,0.00,matched,"Reference, payer and open amount of INV-4226 all agree",8.1
+PAY-9011,Northfield Canteen Services,1946.95,INV-4248,1946.95,0.00,matched,"Reference, payer and open amount of INV-4248 all agree",8.1
+PAY-9012,Tall Pines Lodge,941.76,INV-4253,941.76,0.00,matched,"Reference, payer and open amount of INV-4253 all agree",8.1
+PAY-9013,Riverside Deli,186.43,INV-4210,186.43,0.00,matched,"Reference, payer and open amount of INV-4210 all agree",8.1
+PAY-9014,Peppercorn Noodle Bar,852.14,INV-4243,852.14,0.00,matched,"Reference, payer and open amount of INV-4243 all agree",8.1
+PAY-9015,Quarry Lane Café,218.28,INV-4232,218.28,0.00,matched,"Reference, payer and open amount of INV-4232 all agree",8.1
+PAY-9016,Station Square Kiosks,511.09,INV-4118,511.09,0.00,matched,"Reference, payer and open amount of INV-4118 all agree",8.1
+PAY-9017,Driftwood Beach Café,469.86,INV-4229,469.86,0.00,matched,"Reference, payer and open amount of INV-4229 all agree",8.1
+PAY-9018,Seven Bridges Hostel,696.54,INV-4249,696.54,0.00,matched,"Reference, payer and open amount of INV-4249 all agree",8.1
+PAY-9019,Sunny Side Diner,765.27,INV-4246,765.27,0.00,matched,"Reference, payer and open amount of INV-4246 all agree",8.1
+PAY-9020,Golden Crust Bakery,259.83,INV-4240,259.83,0.00,matched,"Reference, payer and open amount of INV-4240 all agree",8.1
+PAY-9021,Olive & Thyme Kitchen,1224.34,INV-4257,1224.34,0.00,matched,"Reference, payer and open amount of INV-4257 all agree",8.1
+PAY-9022,Brickyard Bistro,1271.27,INV-4200,1271.27,0.00,matched,"Reference, payer and open amount of INV-4200 all agree",8.1
+PAY-9023,Driftwood Beach Café,186.25,INV-4227,186.25,0.00,matched,"Reference, payer and open amount of INV-4227 all agree",8.1
+PAY-9024,Quarry Lane Café,174.97,INV-4239,174.97,0.00,matched,"Reference, payer and open amount of INV-4239 all agree",8.1
+PAY-9025,Greenway Office Cafés,773.06,INV-4236,773.06,0.00,matched,"Reference, payer and open amount of INV-4236 all agree",8.1
+PAY-9026,Morning Tide Coffee,421.62,INV-4263,421.62,0.00,matched,"Reference, payer and open amount of INV-4263 all agree",8.1
+PAY-9027,Ember Grill House,1467.27,INV-4187,1467.27,0.00,matched,"Reference, payer and open amount of INV-4187 all agree",8.1
+PAY-9028,Brickyard Bistro,1318.72,INV-4264,1318.72,0.00,matched,"Reference, payer and open amount of INV-4264 all agree",8.1
+PAY-9029,Golden Crust Bakery,615.76,INV-4244,615.76,0.00,matched,"Reference, payer and open amount of INV-4244 all agree",8.1
+PAY-9030,Hilltop Golf Club,734.17,INV-4254,734.17,0.00,matched,"Reference, payer and open amount of INV-4254 all agree",8.1
+PAY-9031,Hilltop Golf Club,566.42,INV-4230,566.42,0.00,matched,"Reference, payer and open amount of INV-4230 all agree",8.1
+PAY-9032,Little Fern Café,156.56,INV-4228,156.56,0.00,matched,"Reference, payer and open amount of INV-4228 all agree",8.1
+PAY-9033,Mango Street Eatery,542.52,INV-4267,542.52,0.00,matched,"Reference, payer and open amount of INV-4267 all agree",8.1
+PAY-9034,Riverside Deli,221.09,INV-4181,221.09,0.00,matched,"Reference, payer and open amount of INV-4181 all agree",8.1
+PAY-9035,Bluebell Tea House,50.49,INV-4247,50.49,0.00,part payment,Applied to identified invoice INV-4247; 50.50 stays open (brief v1.3 Constraints),8.1
+PAY-9036,Station Square Kiosks,401.05,INV-4242,281.05,120.00,overpayment,Payment exceeds open amount 281.05 of INV-4242; excess 120.00 held,8.1; 8.2; 8.3
+PAY-9037,Riverside Deli,495.46,INV-4220,495.46,0.00,matched (confirmed correction),Confirmed by Ben on 2026-11-02 (corrections.csv): pays INV-4220; open 495.46,8.1
+PAY-9038,Westgate College Catering,2838.61,INV-4256 INV-4197,2838.61,0.00,split,Reference names two invoices of this customer; open amounts sum exactly to payment: INV-4256 1442.92 + INV-4197 1395.69,8.1
+PAY-9039,Sunny Side Diner,792.45,INV-4215,0.00,792.45,exception,INV-4215 already paid by PAY-9001; whole payment held,8.1; 8.2
+PAY-9040,Quarry Lane Café,152.91,INV-4122,0.00,152.91,exception,INV-4122 already paid in the ledger before this batch; whole payment held,8.1; 8.2
+PAY-9041,KESTREL EVENTS LTD,640.00,,0.00,640.00,exception,"Payer is not in customers.csv and reference 'KESTREL 2211' names no invoice; held, not guessed",8.1; 8.2
+PAY-9042,Little Fern Café,212.40,,0.00,212.40,exception,Reference INV-9999 is not in the ledger; held,8.1; 8.2

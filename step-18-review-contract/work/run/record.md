@@ -1,44 +1,47 @@
-# Run record — weekly receivables run (step 18)
+# Run record: Step 18, Stages 1 to 3
 
-**Job:** weekly receivables run, `work/brief.md` (step 17, v1.3).
-**Report date:** Monday 2 November 2026.
-**Run performed:** 26 December 2026 in the step 18 project thread.
-**Status:** draft only; nothing sent; no customer contacted; no source file changed.
+Report date: Monday 2 November 2026. Brief v1.3 under the step 18 review contract. Output folder `work/run/`, as the request said (the brief names `work/runs/claude/` or `work/runs/fresh/`).
 
 ## Files read
 
-1. `step-18-review-contract/work/brief.md` (copied from step 17, v1.3)
-2. `step-18-review-contract/work/review-contract.md` (this step's contract, committed before the run)
-3. `copperleaf/policies/credit-and-collections-policy.md`, version 4.0 — sections 2, 4, 5, 6, 8, 10, 11
-4. `copperleaf/customers.csv` — credit limits (policy 3.2)
-5. `copperleaf/invoices.csv` — the ledger
-6. `copperleaf/payments-week-44.csv` — 42 payments, 31,367.91
-7. `step-07-month-end-setup/work/month-end/corrections.csv` — one confirmed correction: PAY-9037 pays INV-4220
-8. `step-02-three-deliverables/work/claude/figures.csv` — 40-row snapshot (cross-check)
-9. `step-01-first-whole-job/work/claude/payment-matches.csv` — checked step 1 matches (cross-check)
+| File | Used for |
+| --- | --- |
+| Attached `brief.md`, `review-contract.md` | Instructions; both compared as identical to the repository copies |
+| Attached `run-17.zip` | File list only (five earlier outputs; contents not opened) |
+| Project file `zip.zip` | Repository holding the sources below |
+| `copperleaf/payments-week-44.csv` | Payments |
+| `copperleaf/invoices.csv` | Ledger |
+| `copperleaf/customers.csv` | Customer names (contact columns not copied into outputs) |
+| `copperleaf/policies/credit-and-collections-policy.md` (v4.0) | Rules |
+| `step-07-month-end-setup/work/month-end/corrections.csv` | Confirmed allocation (PAY-9037) |
+| `copperleaf/README.md` | Background |
+| `copperleaf/emails/` (four emails) | Information only |
+| `step-01-first-whole-job/work/claude/payment-matches.csv` | Cross-check, after matching |
 
-No web search, memory or other file was used as a source. The worker did not read `copperleaf/archive/credit-limits-2025.csv` or Appendix A.
+Not used: `copperleaf/archive/credit-limits-2025.csv`, policy Appendix A, and any step 17 or 18 run output.
 
-## Steps taken
+## Checks run
 
-1. Read the brief and the review contract.
-2. Confirmed the report date, scope, authority and the seven review checks (R1–R7).
-3. Read all 42 payments in `payments-week-44.csv`: payment_id, payer, amount, reference, method.
-4. Matched each payment against `invoices.csv` and `customers.csv`, applying `corrections.csv` first.
-5. Produced `01-payment-matches.csv` and `01-exceptions.md`: 31,367.91 total; 29,450.15 applied; 1,917.76 unallocated in 5 exceptions.
-6. **STOP after stage 1** — listed the matches and exceptions for a person to check. Person replied "Go on to stages 2 and 3."
-7. Aged the open invoices from the ledger after applied payments and confirmed corrections: 39 open invoices, total open 36,382.79, overdue 17,270.18, disputed 1,084.06.
-8. Produced `02-aged-open-invoices.csv` and `02-summary.md`.
-9. Drafted the reminders due from the stage 2 list and policy 5.1/6.2: 11 reminders totalling 14,300.45, 3 coming up totalling 2,969.73, 1 excluded (disputed), 24 not yet due.
-10. Produced `03-reminders-due.md` with stage, action, who acts, policy section, exclusions, needs-a-person list, stage arithmetic and count reconciliation.
-11. Wrote this record. Sent nothing; changed no other file; did not commit or push.
+- 42 payments in the source, 42 rows in the output, each ID once; names and amounts agree with the source.
+- Batch 31,367.91 = applied 29,450.15 + unallocated 1,917.76, on every row and in total. The batch total was also summed separately from the source file.
+- Cross-check with step 1 (applied 25,784.54): differences only on PAY-9035, 9036, 9037 and 9038, which step 1 left for a person. They total 3,665.61, the whole difference. They are now applied under the brief's part-payment, overpayment and split rules and the confirmed correction.
 
-## Anything I was unsure of
+## Notes for the reviewer
 
-- Approved reminder templates are not in the folder. No wording was invented; each row is marked "approved template needed".
-- INV-4220 appears open in `figures.csv` but is paid by the confirmed correction. The correction was applied; the stale snapshot is flagged.
-- INV-4161 is at 58 days and reaches 60 on 4 November 2026; the hold trigger is "more than 60 days", so it becomes a hold proposal on 5 November unless paid.
+- Policy 4.0 has no section for an exact match, a part payment or a split. Those rows cite 8.1 (no guesswork) as the nearest rule.
+- The repository already holds files in `step-18-review-contract/work/run/`. They were not opened or overwritten.
+- These checks are the worker's own, not an independent review.
 
-## Anything I stopped for
+## Stages 2 and 3
 
-Nothing stopped the run. No file was missing or unreadable. Items needing Ben or Rosa are listed under "Needs a person" in `03-reminders-due.md`.
+The person replied "Go on to stages 2 and 3" after the stage 1 handoff.
+
+- Also read: `step-02-three-deliverables/work/claude/figures.csv` (cross-check only) and the stage 1 output.
+- 39 open invoices, 36,382.79: equals ledger open less applied payments; each invoice appears once.
+- 11 invoices on the reminder list match every non-disputed invoice 7 or more days overdue; none is disputed or paid.
+- Only difference from step 2: INV-4220 (495.46), paid under the confirmed correction.
+- The review contract asks for a reason and policy section on every row; the brief fixes the columns of file 02 without them. The brief's columns were kept and the reasons put in `02-03-row-evidence.csv`. A person should decide whether that is enough.
+
+## Status
+
+All three stages drafted. Nothing sent, no hold placed, nothing committed, no source file edited.

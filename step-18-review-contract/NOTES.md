@@ -10,7 +10,7 @@ I used Claude (the default Claude model in the Claude app) on the free route: an
 - `work/run/record.md`: the run's record — every file read, every step, what was unsure, what stopped.
 - `work/run/`: the run results (01-payment-matches.csv, 01-exceptions.md, 02-aged-open-invoices.csv, 02-summary.md, 03-reminders-due.md) — same results as step 17's staged run.
 - `work/review.md`: the four checks in order (recompute, trace, match, compare), each finding, and verdicts. All totals recomputed by me to the cent from the source files.
-- `work/research-check.md`: 10 citations from Claude's research feature, 7 confirmed, 1 wrong, 2 not found.
+- `work/research-check.md`: 10 citations from Claude's research feature: 4 confirmed (primary legislative URLs opened), 1 wrong, 5 unverified / not found (no primary URL opened).
 - `work/role-contract.md` (Draft 5): the review contract added under Evaluations.
 
 ## What each check caught
@@ -22,7 +22,7 @@ I used Claude (the default Claude model in the Claude app) on the free route: an
 
 ## Research check
 
-7 of 10 citations confirmed. 1 wrong (claim 5 said 30-day grace period; the page said 15 days). 2 not found (claim 3 — page did not contain the claim; claim 4 — no source link provided). Only confirmed claims may be relied on by Rosa.
+4 of 10 citations confirmed (primary legislative URLs opened). 1 wrong (claim 5 said 30-day grace period; the secondary summary said 15 days). 5 unverified / not found (claims 3, 4, 6, 8, 9 had no direct primary URL opened). Only the 4 confirmed claims may be relied on by Rosa.
 
 ## Hours
 
@@ -51,6 +51,6 @@ I changed the instruction 2 prompt: instead of asking Claude to write the review
 
 **What did I learn?** I learned to agree the checks before the run starts, so the result is judged against criteria set in advance, not moved to fit what came back. I also learned to recompute every total from the source files rather than trusting the worker's arithmetic, and to open every research citation before relying on it.
 
-**What was hard, and how did I get past it?** The research citation check was hard: one citation was wrong and two could not be verified, and it would have been easy to mark them confirmed without opening them. I got past it by opening every link and marking each one confirmed, wrong or not found before counting.
+**What was hard, and how did I get past it?** The research citation check was hard: one citation was wrong and five could not be verified against a primary URL, and it would have been easy to mark them confirmed without opening them. I got past it by opening every link and marking each one confirmed, wrong or unverified before counting.
 
 **What will I learn next on my own?** Next I will learn to set the Authority Envelope: which rung each action gets, and how to make "can" match "may" in the apps.
