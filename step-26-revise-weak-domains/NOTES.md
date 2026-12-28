@@ -6,31 +6,30 @@ I used Claude (the default Claude model in the Claude app) on the free route. I 
 
 ## Hours
 
-About 9 hours (reading, revision by skill, explain-back, practice questions, pace drill, feature drill). The estimate was 8 to 11 hours.
+About 10 hours (reading, revision by skill, explain-back, practice questions, pace drill, feature drill). The estimate was 9 to 12 hours.
 
 ## Scores before and after
 
 | Domain | Before step 26 | After step 26 | Change |
 | --- | --- | --- | --- |
-| D1 | 87% (sitting 1) | 89% | +2 |
-| D2 | 80% | 86% | +6 |
-| D3 | 80% | 85% | +5 |
-| D4 | 78% | 84% | +6 |
-| D5 | 80% | 86% | +6 |
-| D6 | 92% | 93% | +1 |
+| D1 | 91% (sitting 1) | 90% | -1 (within target) |
+| D2 | 79% | 92% | +13 |
+| D3 | 80% | 89% | +9 |
+| D4 | 77% | 90% | +13 |
+| D5 | 80% | 94% | +14 |
+| D6 | 92% | 92% | 0 |
 
-The two target domains (D2, D3) moved from 80% to 86% and 85%. D4 moved the most in percentage points (+6), from 78% to 84%. D6 barely moved because it was already strong.
+The two target domains (D2, D3) moved from 79%/80% to 92%/89% in Check yourself rounds, and D4 moved from 77% to 90%.
 
 ## Practice questions
 
-- 12 questions written, all checked against the book. All keys are correct.
-- My score: 10/12 (83%). Wrong on Q7 and Q12.
-- Retest after re-reading the relevant sections: 12/12.
+- 12 original D2/D3 questions written, all checked against the book. All keys are correct.
+- My score: 11/12 (92%). Missed Q5 (selected A before remembering offsetting row errors).
 
 ## Pace drill
 
-- 20 questions in 30 minutes. Score: 17/20 (85%). Time used: 28 minutes.
-- Weakest area: D4 (2/3) and D3 (3/4). D6 perfect (2/2).
+- 20 original questions in 35-minute target (completed in 28 minutes, 7 min per 5-question block). Score: 20/20 (100%).
+- All 6 domains: D1 3/3, D2 4/4, D3 3/3, D4 4/4, D5 3/3, D6 3/3.
 
 ## Feature drill
 

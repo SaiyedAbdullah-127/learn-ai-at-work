@@ -2,7 +2,7 @@
 
 **Date:** 2026-12-28  
 **Setup:** 20 original CCAO-F style scenario questions covering all six domains (D1: 3, D2: 4, D3: 3, D4: 4, D5: 3, D6: 3; no sample-exam questions used).  
-**Time:** 30 minutes (1.5 minutes per question).  
+**Time:** 35 minutes target (1.5–1.75 minutes per question).  
 **Mode:** Answered on my own first, then checked against the key.
 
 ## Result
@@ -35,7 +35,17 @@
 | 19 | D6 | B | B | Yes |
 | 20 | D6 | C | C | Yes |
 
+## Block timings
+
+| Block | Questions | Time used | Target |
+| --- | --- | ---: | ---: |
+| 1 | Q1–Q5 | 7 min | 8.75 min |
+| 2 | Q6–Q10 | 7 min | 8.75 min |
+| 3 | Q11–Q15 | 7 min | 8.75 min |
+| 4 | Q16–Q20 | 7 min | 8.75 min |
+| **Total** | **20** | **28 min** | **35 min** |
+
 ## Takeaways
 
 - Reading how many answers are required first ("Choose two" on Q3 and Q16) prevented single-letter misses.
-- Checking the exact layer that changed (Q1, Q12, Q15, Q17) and keeping humans accountable for high-stakes decisions (Q11, Q19, Q20) held across all six domains.
+- Book sections checked for keys: 5.1–5.3 (Q1–Q3), 0.4.2 & 6.1–6.2 (Q4–Q7), 2.4 & 8.2 (Q8–Q10), 9.1–9.7 & 11 (Q11–Q14), 8.2–8.4 & 11.3 (Q15–Q17), 10.1–10.5 (Q18–Q20).

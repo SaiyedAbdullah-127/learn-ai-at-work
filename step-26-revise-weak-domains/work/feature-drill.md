@@ -11,7 +11,7 @@ All features tested on the free route where possible; project, skill, and connec
 | 3 | One-page bank summary memo formatted for Amira to read and export | Artifact (document) | Standalone deliverable meant to be viewed, reviewed, and exported | Beats inline chat text (harder to export cleanly) and beats a skill alone (skill defines shape; artifact holds the output) |
 | 4 | Checking current UK statutory late-payment interest rules with primary links | Research (web search) | Needs live, current public statutes with URLs to open and verify | Beats model memory (dated training cutoff) and beats project knowledge (Copperleaf's repo doesn't hold external law) |
 | 5 | Testing whether a fresh chat leaks any prior Copperleaf assumptions | Incognito chat | Leaves no history and reads no saved memory | Beats a normal chat (retains history) and beats a project chat (loads project instructions and files) |
-| 6 | Keeping preferred date format (`2 November 2026`) and table style across chats | Project instructions (or reviewed memory) | Stable formatting preferences belong in instructions or reviewed memory | Beats pasting preferences every prompt (wastes time) and beats KSoR (KSoR is for business rules, not style preferences) |
+| 6 | Answer questions from a folder of policy documents that the team updates every week | Scoped connector (*simulated*) + project | A connector reads live updates from the approved folder without stale manual copies | Beats static file upload (goes stale on weekly updates) and beats app memory (memory isn't a governed policy store) |
 
 ## Part B: Layer lab — change one layer at a time (*simulated* on free route)
 
