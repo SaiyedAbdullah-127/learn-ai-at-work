@@ -6,7 +6,7 @@ I used Claude (the default Claude model in the Claude app) on the free route. I 
 
 ## Hours
 
-About 10 hours (exam-day plan, three sittings, two mocks, reviews, booking decision). The estimate was 9 to 12 hours.
+About 10 hours (exam-day plan, two sample sittings, two unseen mocks, reviews, booking decision). The estimate was 10 to 12 hours.
 
 ## Mock scores
 
@@ -16,11 +16,11 @@ About 10 hours (exam-day plan, three sittings, two mocks, reviews, booking decis
 
 ## Readiness gate
 
-Passed. Three sittings in a row at 85% or better, no domain under 75% (lowest domain across all three: 85% on D4 in Mock A, then 90%+ in Mock B).
+Mock A (91%) and Mock B (94%, supervised by Syed Anas) both scored above 85% with every domain >=85%; Sitting 1 was 83% and Sitting 2 was 89% (taken on 2026-12-26). Note: 3-day spacing between Sitting 1 and Sitting 2 is still pending if an official spaced PCAO-F re-sit is required before booking.
 
 ## Booking decision
 
-Book the exam. The readiness gate is passed, Mock B is at 94% with every domain at 90% or better, and the trend is rising across every sitting from step 12 (69%) to step 27 (94%).
+Target exam: **CCAO-F** (after confirming spaced readiness-gate timing, target booking window: early January 2027). Mock B is at 94% with every domain at 90% or better, and the trend rose from step 12 (26/35, 74%) through step 27 (Mock B 94%).
 
 ## Reflection
 

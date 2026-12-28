@@ -2,7 +2,9 @@
 
 ## The day before
 
-- Sleep. Don't cram. Read the words table (step 25, `work/words.md`) once, lightly.
+- Sleep. Don't cram. Read the words table (step 25, `work/words.md`) once, lightly — especially mixed-up terms: **Authority Envelope** (vs Role Contract), **KSoR** (vs project memory), **Review Contract** (vs post-run spot-check), and **Requires revision** (vs **Requires human correction**).
+- Review the **five patterns** before bed: (1) verify independently, (2) find the layer that changed, (3) protect data before sharing, (4) size the action to the problem, (5) a person stays accountable.
+- **Step 26 watch-items:** watch **D2** (four checks order & fitness for reader) and **D4** (decompose & job needs); circle `"choose two"` before reading any stem.
 - Check the exam's technical requirements (browser, camera, ID) the day before, not on the day.
 - Lay out ID, water, and a quiet room. Close every other app.
 

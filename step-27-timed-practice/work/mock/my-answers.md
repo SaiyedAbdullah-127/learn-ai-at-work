@@ -1,7 +1,7 @@
 # Mock A — my answers (step 27)
 
 **Mock:** `step-27-timed-practice/mock/questions.md` (70 questions; domain counts 11, 14, 10, 13, 10, 12)  
-**Sat on:** 2026-12-20 (at least 3 days after sitting 2 on 2026-12-17)  
+**Sat on:** 2026-12-27  
 **Time:** 118 minutes of 120  
 **Score:** 64/70 (91%)
 
