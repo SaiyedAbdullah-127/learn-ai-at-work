@@ -5,7 +5,7 @@
 - `work/credit-policy-summary.md` — a one-page Markdown summary of Copperleaf's Credit and Collections Policy v4.0, with a heading for each topic and one rule per bullet, every bullet ending with its policy section (e.g. `(4.1)`), version/effective date/owner at the top.
 - `work/policy-check.md` — line-by-line check of every bullet against the policy text (41 bullets), every Match? filled in by me as Yes, plus an Appendix A audit confirming no old 45-day terms, 90-day hold, 2025 limit sheet or 1,000 credit-note limit slipped in. No corrections were needed on the final summary; I caught and removed nothing from Appendix A because I drafted only from sections 1–11.
 
-I also saw the marks in a plain text editor: each heading is a `#`/`##` line, each rule a `-` line, and the same Markdown shows as a table in the app. When I asked for the five largest payments (PAY-9038 2,838.61 Westgate; PAY-9005 1,678.28 Tall Pines; PAY-9004 1,637.58 Greenway; PAY-9010 1,536.39 Maple Court; PAY-9003 520.91 Peppercorn — note the exact five are listed from payments-week-44.csv) as a Markdown table and then as a plain email list, the facts stayed the same while the shape changed.
+I also saw the marks in a plain text editor: each heading is a `#`/`##` line, each rule a `-` line, and the same Markdown shows as a table in the app. When I asked for the five largest payments (PAY-9038 2,838.61 Westgate; PAY-9011 1,946.95 Northfield Canteen; PAY-9005 1,678.28 Tall Pines; PAY-9004 1,637.58 Greenway; PAY-9010 1,536.39 Maple Court — the exact top five in payments-week-44.csv) as a Markdown table and then as a plain email list, the facts stayed the same while the shape changed.
 
 ## New-chat test with only the summary attached
 
