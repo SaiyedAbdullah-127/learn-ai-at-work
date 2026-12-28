@@ -15,7 +15,7 @@ Worked out from Copperleaf's files:
 - **Not yet due:** 18,028.55.
 - **Customers with overdue invoices:** 8 (Harbourline Hotels Group, Pocket Espresso Bar, Seven Bridges Hostel, Maple Court Care Home, Westgate College Catering, Fig & Honey Patisserie, Brickyard Bistro, Riverside Deli — the last is paid by correction).
 - **Oldest overdue invoice:** INV-4141, Harbourline Hotels Group, 1,414.76, 72 days overdue.
-- **Harbourline Hotels Group:** 4 invoices overdue totalling 7,966.05 (1,414.76 + 1,115.12 + 2,583.78 + 2,852.39). This is one customer owing 22% of all open receivables.
+- **Harbourline Hotels Group:** 5 invoices overdue totalling **10,211.79** (`INV-4141` 1,414.76 [72d] + `INV-4161` 1,115.12 [58d] + `INV-4193` 2,583.78 [38d] + `INV-4207` 2,852.39 [29d] + `INV-4238` 2,245.74 [5d]). This is one customer owing 28% of all open receivables.
 - **Overdue in the 60+ day band:** 1,414.76 (INV-4141 only, but it is 72 days old).
 - **Payments received last week:** 42 payments totalling 31,367.91; 5 unallocated totalling 1,917.76.
 
@@ -24,7 +24,7 @@ Worked out from Copperleaf's files:
 ### Action 1: Chase the one big overdue customer first
 
 **Who owns it:** Ben (Credit Controller).
-**What:** Harbourline Hotels Group owes 7,966.05 across four invoices, one of which (INV-4141) is 72 days overdue. Ben phones Harbourline's accounts contact this week (policy 5.1: 35 days = phone call; 45 days = final notice; 60 days = hold). INV-4141 has already passed the 60-day hold trigger.
+**What:** Harbourline Hotels Group owes **10,211.79** across five overdue invoices (`INV-4141` at 72 days, `INV-4161` at 58 days, `INV-4193` at 38 days, `INV-4207` at 29 days, `INV-4238` at 5 days). Ben phones Harbourline's accounts contact this week (policy 5.1: 35 days = phone call; 45 days = final notice; 60 days = hold). INV-4141 has already passed the 60-day hold trigger.
 **How we will know it worked:** Harbourline's balance drops below 5,000 within 30 days, or a payment plan is agreed and recorded in the case file.
 
 ### Action 2: Put the hold policy to work
