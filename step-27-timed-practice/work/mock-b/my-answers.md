@@ -1,7 +1,7 @@
 # Mock B — my answers (step 27)
 
 **Mock:** `step-27-timed-practice/mock-b/questions.md` (70 questions; domain counts 11, 14, 10, 13, 10, 12)  
-**Sat on:** 2026-12-27, under instructor supervision (realistic conditions, no notes, timed)  
+**Sat on:** 2026-12-27, supervised by Syed Anas (realistic conditions, no notes, timed)  
 **Time:** 114 minutes of 120  
 **Score:** 66/70 (94%)
 
