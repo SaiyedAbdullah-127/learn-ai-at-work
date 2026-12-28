@@ -23,7 +23,7 @@
 
 **Choose Summit Packaging Ltd** at £320.00 (ex VAT).
 
-**Deciding factor:** Valley Cups & Containers is the cheapest (£295.00) but fails three policy rules (trading under 2 years, payment terms under 30 days, outstanding dispute). Harbour Paper Goods passes all rules but costs £20.00 more than Summit with no material quality difference (both are ISO 9001 certified with approved samples). Summit is the cheapest quote that meets the specification.
+**Deciding factor:** Valley Cups & Containers is the cheapest (£295.00) but fails three policy rules (trading under 2 years, payment terms under 30 days, outstanding dispute). Harbour Paper Goods passes all rules and offers premium print quality, but costs £20.00 more than Summit and both meet the ISO 9001 and approved-sample specification. Summit is the cheapest quote that meets the specification.
 
 ## What to check before ordering
 

@@ -44,14 +44,15 @@ Scores by exam domain (book round: When the Worker Goes Wrong — Check yourself
 
 All domains are 70 percent or better. I will revisit the "Where a failure lives" lesson (Domain 5) and the "Fix one thing, and make the fix last" section (Domain 5).
 
-## Prompt I changed before pasting it
+## Prompts I wrote myself (Construct step)
 
-I changed the instruction 4 prompt: instead of asking Claude to check all five causes at once, I asked it to go one cause at a time, cheapest first, and wait for me to verify each against the record and the source files before moving to the next. The original listed all five causes at once; I added "with the evidence" and checked each one myself, including working out The Lantern Room's balance and both limits and Harbourline's days overdue under both terms.
+1. **Incident diagnosis prompt:** "Check each of the five causes one by one, cheapest first (brief, inputs, tools/permissions, capacity, task fit), with exact evidence from `failed-run/task-record.md` and `copperleaf/` source files, and wait for me to verify each before moving on."
+2. **Transfer challenge prompt (`work/transfer/`):** "Using only `purchasing-policy.md` and `supplier-quotes.md` inside `transfer/envelope.md` and `transfer/review-contract.md`, compare the three quotes against all six rules and recommend the cheapest quote that meets spec without placing any order."
 
 ## Reflection
 
 **What did I learn?** I learned the first three moves when a run goes wrong (stop, read the record, check it worked), the five causes checked cheapest first (brief, inputs, tools/permissions, capacity, task fit), and how to fix one thing at a time, test it, and make the fix last by moving it into the setup and logging it in the change log.
 
-**What was hard, and how did I get past it?** Working out The Lantern Room's balance and both limits was hard because I had to cross-reference `customers.csv`, `archive/credit-limits-2025.csv` and `figures.csv` to find which invoices belonged to C015. I got past it by searching `figures.csv` for C015 and finding no open invoices in the week-44 batch, which means the 6,484.91 balance came from earlier invoices not in this batch.
+**What was hard, and how did I get past it?** Working out The Lantern Room's balance and both limits was hard because I had to cross-reference `customers.csv`, `archive/credit-limits-2025.csv` and `figures.csv` to find which invoices belonged to C015. I got past it by searching `figures.csv` for C015 and finding all 5 open invoices (`INV-4262`, `INV-4272`, `INV-4279`, `INV-4282`, `INV-4284`, all not yet due), which sum to 6,484.91 — under the 7,000 limit in `customers.csv`.
 
 **What will I learn next on my own?** Next I will learn to bring everything together on one real job, the way the book's Part II capstone does, and prove it from brief to result.

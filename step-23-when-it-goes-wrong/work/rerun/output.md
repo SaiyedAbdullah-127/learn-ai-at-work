@@ -1,7 +1,7 @@
 # Corrected Rerun Output — Step 23
 
-**Date:** 2026-11-03  
-**Brief:** v2 (explicitly names `copperleaf/customers.csv`, `copperleaf/invoices.csv`, `copperleaf/payments-week-44.csv`, `credit-and-collections-policy.md` v4.0, and `work/ksor/`). Archive paths excluded.
+**Date:** Monday 2 November 2026 (`2026-11-02`)  
+**Files read:** `copperleaf/invoices.csv` (2026-11-02), `copperleaf/payments-week-44.csv` (2026-11-02), `copperleaf/customers.csv` (2026-11-02), `step-07-month-end-setup/work/month-end/corrections.csv` (2026-11-02), `copperleaf/policies/credit-and-collections-policy.md` v4.0 (effective 2026-03-01), `work/ksor/*` (approved 2026-12-26). Archive paths excluded.
 
 ## Summary Totals
 
