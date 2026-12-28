@@ -29,7 +29,7 @@ Every brief has the check-prompt response and my own check in its file in `work/
 ## Hand-off and where the work lives
 
 - **Hand-off:** brief 3 was handed off on the **free route** in a fresh ordinary chat with the complete instruction and no other context, marked **simulated: not run unattended**. It ran on this computer (not cloud), took about 1 minute, changed only `work/hand-off-result.md`, sent nothing, and the result **matched brief 3 exactly** (INV-4247 50.50, INV-4251 818.52, total 869.02). No scheduled task or cloud branch was used.
-- **Where it lives:** `work/where-it-lives.md` records the thread and file path for each brief. Next-day fresh-thread check on 27 December 2026: a new chat asked "What did we find in the five briefs yesterday?" could not recall anything; the saved files in `work/briefs/` were still there and held all five results. The files survived; the chat did not.
+- **Where it lives:** `work/where-it-lives.md` records the thread and file path for each brief. Fresh-thread check on 28 December 2026: an ordinary chat outside the project asked "What did we find in the five briefs?" could not recall anything; the saved files in `work/briefs/` were still there and held all five results. The files survived; the chat did not.
 - **Announcement:** `work/announcement-for-amira.md` reads OpenAI's 22 December 2026 "ChatGPT for Financial Services gets smarter with GPT-6.3 Astra" announcement with the book's four questions. I opened and checked it; its benchmark is a vendor claim and it is an enterprise product for financial institutions, not a Copperleaf receivables worker.
 
 ## Optional ChatGPT repeat
