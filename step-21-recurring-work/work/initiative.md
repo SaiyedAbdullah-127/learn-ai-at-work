@@ -13,7 +13,7 @@
 | 5 | A reminder template is missing | Observe | Mark "approved template needed"; do not invent wording | 5.1, 5.3 |
 | 6 | An invoice has become disputed | Observe | Flag it; stop reminders (6.2) | 6.2 |
 | 7 | A customer's balance has dropped below the hold threshold | Observe | Note it; do not lift the hold (only Rosa may lift) | 4.4 |
-| 8 | The payments file for the week has not arrived by Monday 09:00 | Observe | Stop with a clear message; do not guess | 9.2 |
+| 8 | The payments file for the week has not arrived by Monday 09:00 | Observe | Stop with a clear message; do not guess | 10.4 (book 9.2) |
 | 9 | A new invoice is more than 60 days overdue | Recommend | Propose a hold for Rosa; do not approve | 4.1, 4.3 |
 | 10 | A customer has paid in full but the ledger still shows open | Observe | Flag it; do not change the ledger | 8.1 |
 

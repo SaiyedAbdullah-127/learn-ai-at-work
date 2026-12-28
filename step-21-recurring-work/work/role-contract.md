@@ -1,6 +1,6 @@
-# Copperleaf Receivables Worker — Role Contract (Draft 8)
+﻿# Copperleaf Receivables Worker â€” Role Contract (Draft 8)
 
-**Version:** Draft 8, 26 December 2026 · **Owner:** Rosa, Finance Manager · **Type:** standing AI Worker, with delegated jobs from briefs.
+**Version:** Draft 8, 26 December 2026 Â· **Owner:** Rosa, Finance Manager Â· **Type:** standing AI Worker, with delegated jobs from briefs.
 
 *(Same as Draft 7, plus the additions below.)*
 
@@ -52,10 +52,10 @@
 
 ## Change log
 
-- **26 December 2026** — Approved by Rosa (pending) — Draft 2: review checks and the weekly reminder run, from step 15.
-- **26 December 2026** — Approved by Rosa (pending) — Draft 3: knowledge, memory and state named, from step 16.
-- **26 December 2026** — Approved by Rosa (pending) — Draft 4: weekly run brief, from step 17.
-- **26 December 2026** — Approved by Rosa (pending) — Draft 5: review contract, from step 18.
-- **26 December 2026** — Approved by Rosa (pending) — Draft 6: Authority Envelope, from step 19.
-- **26 December 2026** — Approved by Rosa (pending) — Draft 7: KSoR, from step 20.
-- **26 December 2026** — Approved by Rosa (pending) — Draft 8: two recurring jobs, from step 21.
+- **26 December 2026** â€” Approved by Rosa (pending) â€” Draft 2: review checks and the weekly reminder run, from step 15.
+- **26 December 2026** â€” Approved by Rosa (pending) â€” Draft 3: knowledge, memory and state named, from step 16.
+- **26 December 2026** â€” Approved by Rosa (pending) â€” Draft 4: weekly run brief, from step 17.
+- **26 December 2026** â€” Approved by Rosa (pending) â€” Draft 5: review contract, from step 18.
+- **26 December 2026** â€” Approved by Rosa (pending) â€” Draft 6: Authority Envelope, from step 19.
+- **26 December 2026** â€” Approved by Rosa (pending) â€” Draft 7: KSoR, from step 20.
+- **26 December 2026** â€” Approved by Rosa (pending) â€” Draft 8: two recurring jobs, from step 21.
