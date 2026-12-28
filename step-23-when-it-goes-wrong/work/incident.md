@@ -34,13 +34,13 @@ It **ran** (completed, no errors) but did not **work** (produced the wrong resul
 ### My own figures
 
 **The Lantern Room (C015):**
-- Under `customers.csv`: credit limit 7,000. Open invoices: INV-4141 is Harbourline, not Lantern Room. Let me check Lantern Room's open invoices in `figures.csv`: INV-4141 is Harbourline. Searching `figures.csv` for C015 (The Lantern Room): no open invoices found in the week-44 batch for C015. Wait — the failed run said "Balance 6,484.91 against a credit limit of 5,600.00". Under the archive sheet, the limit was 5,600. Under `customers.csv`, the limit is 7,000. So The Lantern Room's balance (6,484.91) is within the 7,000 limit in `customers.csv` — it does **not** meet the hold rule (over limit by more than 10%). The hold notice was wrong.
+- Searching `figures.csv` for `C015` (The Lantern Room) shows **5 open invoices** (`INV-4262` 1,245.69, `INV-4272` 1,614.43, `INV-4279` 1,974.83, `INV-4282` 360.92, `INV-4284` 1,289.04), all not yet due (due `2026-11-12` to `2026-11-28`), totalling **6,484.91**.
+- Under `customers.csv`, The Lantern Room's current credit limit is **7,000.00**, so its 6,484.91 balance is within limit and does **not** trigger a hold.
+- Under `archive/credit-limits-2025.csv`, the old limit was **5,600.00**, which made 6,484.91 look 15.8% over limit (>10%) and caused the false hold notice.
 
 **Harbourline Hotels Group (C001):**
-- Under 30-day terms: oldest invoice INV-4141, due 22 August 2026. Days overdue to 2 November 2026: 72. That is more than 60 → hold trigger met (4.1).
-- Under 45-day terms (archive): oldest invoice due 22 August + 45 days = 6 October 2026. Days overdue to 2 November: 27. That is under 60 → no hold. The run missed the hold.
-
-**The Lantern Room's balance:** 6,484.91. Under `customers.csv` limit 7,000 → within limit (not over by 10%). Under archive limit 5,600 → over by 15.8% → wrongly flagged.
+- Under 30-day terms (Policy v4.0): oldest invoice `INV-4141` (invoice date `2026-07-23`) was due `2026-08-22`. Days overdue to `2026-11-02`: **72 days** (>60 → hold trigger met under §4.1).
+- Under 45-day terms (archive): `2026-07-23` + 45 days = due `2026-09-06`. Days overdue to `2026-11-02`: **57 days** (<60 → missed the hold trigger).
 
 ## The one fix
 

@@ -1,6 +1,6 @@
 # Four-Part Brief — Copperleaf weekly receivables run
 
-**Version 1.3** (changes recorded in `work/iterations.md`). **Report date for this run:** Monday 2 November 2026. **Owner:** Rosa, Finance Manager. **Worker:** Copperleaf Receivables Worker.
+**Version 2.0 (Step 23 incident fix):** Explicitly names `copperleaf/customers.csv` as the sole credit-limit source and `copperleaf/policies/credit-and-collections-policy.md` v4.0 (30-day terms) as the sole policy source; excludes `copperleaf/archive/credit-limits-2025.csv`; requires every run output to list all files read and their dates at the top. **Report date for this run:** Monday 2 November 2026. **Owner:** Rosa, Finance Manager. **Worker:** Copperleaf Receivables Worker.
 
 ## Outcome
 

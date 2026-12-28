@@ -27,7 +27,7 @@ About 8 hours (reading, diagnosis, five causes, figures, fix, rerun, role contra
 
 ## Defence
 
-**Recording link:** `https://drive.google.com/file/d/1_cu5TKfX65zTLIPc7_uOHfACVYMgjl96/view?usp=sharing` (Anyone with the link can view). Script in `work/defence-script.md`.
+**Recording link:** `https://drive.google.com/file/d/19MyVxrlO8sPMcOeaixGh2XGmt5neg4ss/view?usp=drive_link` (Anyone with the link can view). Script in `work/defence-script.md`.
 
 ## Check yourself — book round, done on my own without AI help
 

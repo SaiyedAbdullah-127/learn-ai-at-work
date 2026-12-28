@@ -12,4 +12,4 @@
 ## Incident Corrections Verified
 
 1. **The Lantern Room (`C015`):** Balance is **6,484.91**. Current credit limit in `copperleaf/customers.csv` is **7,000.00** (not the superseded 2025 archive limit of 5,600.00). **Result:** Under credit limit; **no credit hold proposed**.
-2. **Harbourline Hotels Group (`C001`):** Under Policy v4.0 **30-day terms**, `INV-4141` (due `2026-08-22`, amount **1,414.76**) is **72 days overdue** (not 27 days under old 45-day terms). Exceeds the >60-day hold trigger (§4.1); hold proposal drafted for Rosa to approve and Amira to be notified (limit `25,000` > `10,000`).
+2. **Harbourline Hotels Group (`C001`):** Under Policy v4.0 **30-day terms**, `INV-4141` (due `2026-08-22`, amount **1,414.76**) is **72 days overdue** (not 57 days under old 45-day terms). Exceeds the >60-day hold trigger (§4.1); hold proposal drafted for Rosa to approve and Amira to be notified (limit `25,000` > `10,000`).
