@@ -7,7 +7,7 @@
 
 ## 1. Read the record first
 
-Opened `work/runs/claude/record.md` before the results. It read: policy v4.0 sections 2, 4, 5, 6, 8, 10, 11; `customers.csv`; `invoices.csv`; `payments-week-44.csv`; `corrections.csv`; `figures.csv` and `payment-matches.csv` (cross-check only). It did **not** read `copperleaf/archive/credit-limits-2025.csv` or Appendix A. Nothing outside the brief's named files was touched. Every file it read is listed with its date.
+Opened `work/runs/claude/record.md` before the results. It read: `copperleaf/payments-week-44.csv`, `copperleaf/invoices.csv`, `copperleaf/customers.csv`, `step-07-month-end-setup/work/month-end/corrections.csv`, `copperleaf/policies/credit-and-collections-policy.md` v4.0, `brief.md`, `authority-envelope.md`, `review-contract.md`, `work/ksor/` (5 files), `copperleaf/README.md`, `copperleaf/emails/` (4 files), plus `step-01/payment-matches.csv`, `step-02/figures.csv`, and `step-02/my-checks.md` (cross-check only). It did **not** read `copperleaf/archive/credit-limits-2025.csv` or Appendix A. Every file it read is listed with its date.
 
 ## 2. The four checks, in order
 
@@ -66,7 +66,7 @@ No claim was found that cites nothing.
 | `01-payment-matches.csv` | Ready to use | Ben reviews against the ledger; no change needed |
 | `01-exceptions.md` | Ready to use | Ben follows up on 5 unallocated payments within 5 working days (8.2) |
 | `02-aged-open-invoices.csv` | Ready to use | Used for the reminder list and any reporting |
-| `02-summary.md` | Ready to use | Cross-checked against the October month-end report; matches |
+| `02-summary.md` | Ready to use | Cross-checked against step 2 `figures.csv` (minus confirmed correction 495.46); matches |
 | `03-reminders-due.md` | Requires revision (minor) | Rosa to supply approved reminder templates for each stage; until then Ben uses office templates. The list itself is correct; only the message wording is missing |
 | `work/runs/claude/record.md` | Ready to use | Filed as evidence of what was read |
 
