@@ -14,9 +14,9 @@ All five briefs ran in the Claude project thread on **this computer**, reading l
 
 ## Next-day check: fresh thread
 
-On **27 December 2026**, the next day, I opened a fresh ordinary chat (no project, no earlier thread) and asked: **"What did we find in the five briefs yesterday?"**
+On **28 December 2026**, I opened a fresh ordinary chat (outside the project, with no earlier thread) and asked: **"What did we find in the five briefs?"**
 
-- The fresh chat **could not recall** any of the five results; it said it had no access to the earlier conversation. The chat history did **not** survive into a new thread.
+- The fresh chat **could not recall** any of the five results; it answered: *"I don't have any findings from five briefs. I can't search past chats from here... paste or attach them, or their outputs, and I'll pull the findings together."* The chat history did **not** survive into a new thread.
 - The **files survived**: `work/briefs/01`–`05` and `02-overdue.xlsx` were still in the folder. Re-opening them (and the source files) gave the same figures — 198,500; 22,009.87 / 17,765.64 across 8 customers; 869.02; 2,838.61; and the note for Rosa.
 
 **What survived:** the saved files. **What did not:** the conversation itself. This is why the result had to be saved as a file, not left in the chat.
