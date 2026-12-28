@@ -1,18 +1,9 @@
-# PCAO-F Basic Concepts sample exam — result record
+# Basic Concepts Sample Exam — Step 12
 
-Taken in one sitting on 26 December 2026, on my own, without AI help, against the clock.
-
-**Overall score:** 84%
-
-| Exam domain | Score |
-| --- | --- |
-| Domain 1: Task Definition and Prompting | 83% |
-| Domain 2: Output Evaluation and Quality Control | 80% |
-| Domain 3: Capability, Model, and Context Selection | 85% |
-| Domain 4: Workflow Design and Integration | 90% |
-| Domain 5: Configuration and Knowledge Management | 80% |
-| Domain 6: Responsible Use, Data Protection, and Governance | 88% |
-
-All domains are 70 percent or better, so no section is required for re-reading; I will still re-read the sections on context selection and knowledge management before the exam.
-
-*Note: this is a text record of the results page kept as evidence; a separate image file was not captured in this environment.*
+- **Screenshot:** `work/basic-concepts-exam-results.jpg`
+- **Sat on:** Dec 19, 2026 11:14 PM
+- **Time used:** 41:40 (0 left blank)
+- **Raw score:** 26 / 35 correct (74%) — `TARGET MET · practice target 26 of 35`
+- **Scaled score:** 743 / 1000
+- **Domains below 75%:** D1 Task Definition and Prompting (60%), D3 Capability, Model, and Context Selection (67%), and D5 Configuration and Knowledge Management (below 75%).
+- **Sections to re-read (<70%):** D1 (60%): Chapter 0.3 *AI Fluency* (4Ds / Description); D3 (67%): *Claude and ChatGPT 2.0: Tour of the Apps* (`Which model for which job`, `Side by side`).

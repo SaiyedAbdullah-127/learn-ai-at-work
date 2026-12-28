@@ -34,7 +34,7 @@ About 6 hours (reading, first draft, checkpoint, claims check, trap check, count
 
 ## Basic Concepts sample exam (taken on my own, without AI help)
 
-Saved screenshot: `work/basic-concepts-exam-results.jpg` (also `work/basic-concepts-exam-results.md`). Sat **Dec 19, 2026 11:14 PM**, time used **41:40**, 0 left blank. Raw score **26/35 (74%)**, scaled score **743/1000** (`TARGET MET · practice target 26 of 35`). Domains below 75%: **D1 (60%)**, **D3 (67%)**, and **D5** (below 75%); will revisit D1, D3, and D5 sections before Step 25.
+Saved screenshot: `work/basic-concepts-exam-results.jpg` (also `work/basic-concepts-exam-results.md`). Sat **Dec 19, 2026 11:14 PM**, time used **41:40**, 0 left blank. Raw score **26/35 (74%)**, scaled score **743/1000** (`TARGET MET · practice target 26 of 35`). Domains below 75%: **D1 (60%)**, **D3 (67%)**, and **D5** (below 75%). Sections to re-read for domains under 70%: Chapter 0.3 *AI Fluency* (D1) and *Tour of the Apps: Which model for which job / Side by side* (D3).
 
 ## Check yourself — book round, done on my own without AI help
 
