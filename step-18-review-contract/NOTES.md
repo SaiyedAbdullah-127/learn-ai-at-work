@@ -16,7 +16,7 @@ I used Claude (the default Claude model in the Claude app) on the free route: an
 ## What each check caught
 
 - **Recompute:** all 9 figures matched to the cent. No discrepancy found; this confirms the run's arithmetic is right.
-- **Trace:** every policy claim traced to policy v4.0 sections or `customers.csv`. No claim that cites nothing. Two rows cite "8.1 (no exception)" which is a policy section reference — acceptable.
+- **Trace:** every policy claim traced to policy v4.0 sections or `customers.csv`. No claim that cites nothing. Matched rows in `01-payment-matches.csv` cite `8.1`, and `02-03-row-evidence.csv` supplies row-level reasons.
 - **Match:** 42 payments, all present once; 5 exceptions with reasons and sections; 11 reminders, 3 coming up, 1 excluded (disputed), 24 not yet due = 39 open invoices. No reminder for a paid or disputed invoice.
 - **Compare:** total open 36,382.79, total overdue 17,270.18, reminder total 14,300.45 — consistent across summary, files and reminders.
 

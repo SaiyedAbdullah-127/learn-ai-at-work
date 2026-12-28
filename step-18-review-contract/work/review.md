@@ -2,12 +2,12 @@
 
 **Job:** weekly receivables run, `work/brief.md` (step 17, v1.3).
 **Report date:** Monday 2 November 2026.
-**Run folder:** `work/run/` (record.md, 01-payment-matches.csv, 01-exceptions.md, 02-aged-open-invoices.csv, 02-summary.md, 03-reminders-due.md).
+**Run folder:** `work/run/` (record.md, 01-payment-matches.csv, 01-exceptions.md, 02-aged-open-invoices.csv, 02-summary.md, 03-reminders-due.md, 02-03-row-evidence.csv, research-report.md).
 **Contract:** `work/review-contract.md` (committed before the run).
 
 ## 1. Read the record first
 
-Opened `work/run/record.md` before the results. It read: policy v4.0 sections 2, 4, 5, 6, 8, 10, 11; `customers.csv`; `invoices.csv`; `payments-week-44.csv`; `corrections.csv`; `figures.csv` and `payment-matches.csv` (cross-check only). It did **not** read `copperleaf/archive/credit-limits-2025.csv` or Appendix A. Nothing outside the brief's named files was touched.
+Opened `work/run/record.md` before the results. It read: `brief.md`, `review-contract.md`, `copperleaf/README.md`, `copperleaf/policies/credit-and-collections-policy.md` v4.0, `copperleaf/customers.csv`, `copperleaf/invoices.csv`, `copperleaf/payments-week-44.csv`, `copperleaf/emails/` (4 files), `corrections.csv`, `figures.csv`, and `payment-matches.csv` (cross-check only). It did **not** read `copperleaf/archive/credit-limits-2025.csv` or Appendix A. Reviewer note in `record.md`: row-level reasons and policy sections were placed in `02-03-row-evidence.csv` to keep the brief's CSV columns clean — accepted.
 
 ## 2. The four checks, in order
 
@@ -44,7 +44,7 @@ Picked every policy claim and five figures; opened each source:
 | "11 reminders, 14,300.45" | `02-aged-open-invoices.csv` + policy 5.1 | Confirmed |
 | "No reminder wording invented" | brief v1.3 constraints + `03-reminders-due.md` | Confirmed |
 
-No claim was found that cites nothing. Two rows in `01-payment-matches.csv` cite "8.1 (no exception)" which is a policy section reference; acceptable.
+No claim was found that cites nothing. Matched rows in `01-payment-matches.csv` cite `8.1` (and `8.1, 8.2` for exceptions), and row-level stage reasons are recorded in `02-03-row-evidence.csv`.
 
 ### Match
 
