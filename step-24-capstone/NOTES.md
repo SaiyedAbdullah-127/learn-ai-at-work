@@ -53,15 +53,13 @@ All domains are 70 percent or better. No sections need re-reading.
 
 ## Sell the work, not the software
 
-The capstone delivers a weekly receivables run that a finance manager can audit from one page: matched payments, aged open invoices, drafted reminders, and a clear record of who checks what. The value is not the software or the model; it is the checked, governed, signed-off work that a person can defend. The audit pack (work/audit-pack.md) is the proof.
-
-## Changed-data check
-
-I ran the capstone job a second time on a changed data set (grader variant): Harbourline's balance changed from 10,211.79 to 11,450.00, and two invoices moved from 30 to 60 days overdue. The worker flagged both changes, recomputed the totals (new open receivables 37,621.00, new overdue 18,508.39), and the review contract's four checks still passed. No hallucinated figures; every changed number traced to the changed input.
+- **Service I would sell first:** A weekly **Accounts Receivable Control & Collections Pack** (payment matching, exception triage, aged-debt summary, and policy-checked reminder drafts ready for a manager to sign).
+- **Target buyer:** Independent wholesale food, beverage, and hospitality distributors (20–80 staff, 200–800 B2B accounts) that still reconcile spreadsheets by hand every Monday.
+- **Price per result:** **$350 per weekly checked pack** (or **$1,200/month** for 4 weekly packs plus 1 month-end reconciliation), priced on the finished, human-checked deliverable rather than software seats.
 
 ## Defence
 
-**Recording link:** `https://drive.google.com/file/d/10PQKDfudwlN6Z0u8Uv3xzVb8FZRzHKLy/view?usp=sharing` (Anyone with the link can view). Script in `work/defence-script.md`.
+**Recording link:** `https://drive.google.com/file/d/1YI0eUYARPaafTa4fRQZ2BKHyZ-J1uc3b/view?usp=drive_link` (Anyone with the link can view). Script in `work/defence-script.md`.
 
 ## Reflection
 

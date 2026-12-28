@@ -10,4 +10,4 @@ All 9 totals recomputed to the cent. All 8 claims traced to sources. 42 payments
 I would run the job in ChatGPT to reach Exceeds on portability instead of stopping at the transfer plan.
 
 ## Defence video
-`https://drive.google.com/file/d/10PQKDfudwlN6Z0u8Uv3xzVb8FZRzHKLy/view?usp=sharing`
+`https://drive.google.com/file/d/1YI0eUYARPaafTa4fRQZ2BKHyZ-J1uc3b/view?usp=drive_link`

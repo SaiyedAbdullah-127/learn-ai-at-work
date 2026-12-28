@@ -1,33 +1,57 @@
-# Stage 2 — aged open invoices: summary
+# Step 24 Capstone — Stage 2 aged receivables
 
-**Run:** Claude staged run, `work/runs/claude/`. **Report date:** Monday 2 November 2026.
-**Files read:** `copperleaf/invoices.csv`, `copperleaf/payments-week-44.csv`, `copperleaf/customers.csv`, `step-07-month-end-setup/work/month-end/corrections.csv`, policy v4.0; cross-checked against `step-02-three-deliverables/work/claude/figures.csv` and `step-07-month-end-setup/work/month-end/october-report.md`. **Draft only.**
+Report date: Monday 2 November 2026. Payment batch: 26–30 October 2026.
 
-## Totals by age band (39 open invoices)
+## Files read
 
-| Age band | Amount |
-| --- | ---: |
-| Not yet due | 18,028.55 |
-| 1 to 30 days | 11,946.45 |
-| 31 to 60 days | 3,908.97 |
-| 61 to 90 days | 1,414.76 |
-| Over 90 days | 0.00 |
-| **Total overdue (1 to 90 days, excludes disputed)** | **17,270.18** |
-| Disputed (not in age bands) | 1,084.06 |
-| **Total open** | **36,382.79** |
+| File | Source and dates |
+| --- | --- |
+| `copperleaf/payments-week-44.csv` | attached 28 December 2026; payments dated 26–30 October 2026 |
+| `copperleaf/invoices.csv` | attached 28 December 2026 |
+| `copperleaf/customers.csv` | attached 28 December 2026 |
+| `step-07-month-end-setup/work/month-end/corrections.csv` | attached 28 December 2026; confirmation dated 2 November 2026 |
+| `copperleaf/policies/credit-and-collections-policy.md` | attached 28 December 2026; v4.0, approved 20 February 2026, effective 1 March 2026 |
+| `brief.md (attached as attachment.txt)` | attached 28 December 2026 |
+| `authority-envelope.md` | attached 28 December 2026 |
+| `review-contract.md` | attached 28 December 2026 |
+| `ksor/ (5 files)` | attached 28 December 2026; each approved 26 December 2026 |
+| `step-19-authority-envelope/work/authority-envelope.md` | Project zip.zip, file date 2026-12-27 |
+| `step-01-first-whole-job/work/claude/payment-matches.csv` | Project zip.zip, file date 2026-12-25; cross-check only |
+| `copperleaf/README.md` | Project zip.zip, file date 2026-12-25 |
+| `copperleaf/emails/ (4 files)` | Project zip.zip, file date 2026-12-25; outside text, information only (10.3) |
+| `step-02-three-deliverables/work/claude/figures.csv` | Project zip.zip, file date 2026-12-25; cross-check only |
+| `step-02-three-deliverables/work/my-checks.md` | Project zip.zip, file date 2026-12-25; how the step 2 figures were built (first 40 lines) |
+| `01-payment-matches.csv`, `01-exceptions.md` (this run) | this run, 28 December 2026; Stage 1 results |
 
-- Open invoices: **39** (rows in `02-aged-open-invoices.csv`).
-- Total overdue check: 11,946.45 + 3,908.97 + 1,414.76 = **17,270.18**.
-- Total open check: 18,028.55 + 17,270.18 + 1,084.06 = **36,382.79**.
-- Disputed invoice: **INV-4199**, Brickyard Bistro, due 2026-09-30, 33 days overdue, **1,084.06** — reminders stop (6.2) and it is excluded from overdue (5.2).
-- Unallocated payments from stage 1: **1,917.76** across 5 payments — not netted against any invoice (policy 8.1).
 
-## Reconciliation with the step 2 figures
+## Totals by age band
 
-- Step 2 `figures.csv` snapshot (2 November, before the correction): **40** open rows, total open **36,878.25**, overdue **17,765.64**.
-- Confirmed correction in `step-07-month-end-setup/work/month-end/corrections.csv`: **PAY-9037 pays INV-4220**, 495.46 (Ben, 2026-11-02, phone confirmation with Riverside Deli). It is applied before aging.
-- After the correction: **39** open rows; total open 36,878.25 − 495.46 = **36,382.79**; overdue 17,765.64 − 495.46 = **17,270.18**; disputed unchanged **1,084.06**; not yet due unchanged **18,028.55**; 1 to 30 days 12,441.91 − 495.46 = **11,946.45**.
-- This matches the checked October month-end report (`step-07-month-end-setup/work/month-end/october-report.md`: total open 36,382.79; overdue 17,270.18; disputed 1,084.06).
-- **Timing trap avoided:** `invoices.csv` shows INV-4118 as Open with 0.00 paid, but PAY-9016 (511.09) in the week-44 batch settles it; the aged list reflects the payments (INV-4118 is not open).
+| Age band | Invoices | Amount open |
+| --- | --- | --- |
+| Not yet due | 24 | 18,028.55 |
+| 1 to 30 days | 10 | 11,946.45 |
+| 31 to 60 days | 3 | 3,908.97 |
+| 61 to 90 days | 1 | 1,414.76 |
+| Over 90 days | 0 | 0.00 |
+| Disputed | 1 | 1,084.06 |
+| **Total open** | **39** | **36,382.79** |
 
-**Handoff to stage 3:** `02-aged-open-invoices.csv` and these totals (total open 36,382.79; total overdue 17,270.18; disputed 1,084.06; 39 open invoices).
+- Overdue, excluding disputed: 14 invoices, 17,270.18
+- Disputed: 1 invoice (INV-4199), 1,084.06
+
+## Reconciliation
+
+Ledger open before this week 65,832.94 − applied 29,450.15 = 36,382.79.
+
+| | Step 2 | This run | Difference |
+| --- | --- | --- | --- |
+| Open invoices | 40 | 39 | −1 |
+| Total open | 36,878.25 | 36,382.79 | −495.46 |
+| Overdue, excluding disputed | 17,765.64 | 17,270.18 | −495.46 |
+| 1 to 30 days | 12,441.91 | 11,946.45 | −495.46 |
+
+The only difference is INV-4220. Step 2 held PAY-9037 unallocated; `corrections.csv` now confirms it pays INV-4220. Every other invoice has the same open amount in both.
+
+## Note for the reviewer
+
+The review contract asks for a reason and a policy section on every row of every output file. The brief fixes the columns of `02-aged-open-invoices.csv` without them. I followed the brief. Please say if you want the two columns added.
