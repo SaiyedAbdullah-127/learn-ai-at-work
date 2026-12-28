@@ -11,4 +11,6 @@
 | 7 | Write KSoR concepts and load them into a project | 20 | `step-20-knowledge-and-state/work/ksor/` and `project-setup.md` | Live (upload) / Simulated (connector) |
 | 8 | Set up a recurring job with a trigger and a checker | 21 | `step-21-recurring-work/work/jobs/` | Simulated (run by hand on free route) |
 
-All eight tasks were done. Task 7's connector part and task 8's trigger part were simulated on the free route; the book's lab tasks for those rows were followed as guides. Task 3's research citation check was done live (10 citations, 7 confirmed).
+All eight tasks were done. Task 7's connector part and Task 8's scheduled/triggered parts were simulated on the free route; Step 18's research citation check was done live (10 citations, 4 confirmed against opened primary URLs).
+
+**How connectors and triggers work in Claude (from the book):** A connector links a Claude project to an external folder (such as Google Drive) with scoped permissions so the worker reads live updates without manual re-uploads, while a scheduled task or trigger starts a standing job at a set time or when a new file arrives and writes its output and run record for a person to review.

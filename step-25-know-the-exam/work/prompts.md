@@ -1,43 +1,7 @@
-# Prompts — step 25 (know the exam)
+# Prompts I wrote for step 25
 
-## Prompt 1 — exam facts
-
-```
-List the facts of the three exams (PCAO-F Exam 1, PCAO-F Exam 2, CCAO-F) from Appendix C: questions, time, pass mark, fee, retake wait, who can take it, how to register. Put them in a table.
-```
-
-## Prompt 2 — readiness
-
-```
-Gather my Check yourself scores from NOTES.md in steps 01 to 23 and present them by domain as a table. Flag any domain under 70 percent.
-```
-
-## Prompt 3 — practice in Claude
-
-```
-For each of the guide's eight practice tasks, name the step where I did it, the file, and whether it was live or simulated. Flag any I missed.
-```
-
-## Prompt 4 — patterns
-
-```
-Name the five patterns behind the right answers, each with a moment from my own bootcamp work.
-```
-
-## Prompt 5 — words
-
-```
-List the exam's words next to the book's words for the same idea, with where I did it in the bootcamp.
-```
-
-## Prompt 6 — basic concepts re-sit
-
-```
-I will sit the Basic Concepts sample exam on my own, without AI help, in 60 minutes. After I am done, I will give you my answers and you will score them by domain and tell me which sections to re-read.
-```
-
-## Prompt 7 — sitting 1
-
-```
-I will sit the full sample exam on my own, without AI help, in 120 minutes. After I am done, I will give you my answers and you will score them by domain, list the missed questions with book sections, and update my baseline.
-```
+1. **Exam facts check:** "Check `work/exam-facts.md` against Appendix C (`https://agentfactory.panaversity.org/appendices/exams/associate-foundations/overview/`) and list any figure that does not match."
+2. **Readiness table:** "Read `NOTES.md` in every step from 01 to 23, extract the Check yourself domain scores without inventing any missing row, and build `work/readiness.md` with domain averages."
+3. **Practice-in-Claude audit:** "Check our 8-task table against the files in `step-17` through `step-21` and flag any gap."
+4. **Words table:** "Build the first two columns (exam word and book word) from Appendix C's *The exam's words and the book's words*; leave the third column blank for me to fill in."
+5. **Baseline analysis:** "Using only `work/readiness.md`, my Basic Concepts re-sit domain percentages, and my Sitting 1 domain percentages (no exam questions pasted), identify my two weakest domains by weight and score."

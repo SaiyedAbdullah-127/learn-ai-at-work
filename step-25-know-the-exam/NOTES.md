@@ -10,11 +10,11 @@ I used Claude (the default Claude model in the Claude app) on the free route. I 
 
 **Compared with step 12:** in step 12 (`Dec 19, 2026`), the Basic Concepts sample exam first sitting scored **26/35 (74%, scaled 743/1000)** (screenshot in `step-12-critical-thinking/work/basic-concepts-exam-results.jpg`; D1 60%, D3 67%, D5 <75%). In step 25, the Basic Concepts re-sit scored **27/35 (77%)**.
 
-**Sitting 1 (step 25, instruction 8):** 58/70 (83%). By domain: D1 87%, D2 80%, D3 80%, D4 78%, D5 80%, D6 92%.
+**Sitting 1 (step 25, instruction 8):** 58/70 (83%). By domain: D1 91% (10/11), D2 79% (11/14), D3 80% (8/10), D4 77% (10/13), D5 80% (8/10), D6 92% (11/12).
 
 ## Two weakest domains
 
-D2 (Output Evaluation and Quality Control, 20% weight) and D3 (Capability, Model, and Context Selection, 15% weight). D4 is borderline (78% in sitting 1 but 82% in the re-sit and 84% in Check yourself). See `work/baseline.md` for the full reasoning.
+D2 (Output Evaluation and Quality Control, 20% weight, 79% sitting 1) and D3 (Capability, Model, and Context Selection, 15% weight, 80% sitting 1 and lowest Check yourself average at 84%). D4 (77% in sitting 1, 85% in Check yourself) is also included in Step 26's skill revision plan. See `work/baseline.md` for the full reasoning.
 
 ## Hours
 
