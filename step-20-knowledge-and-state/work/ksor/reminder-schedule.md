@@ -2,12 +2,12 @@
 type: Policy
 title: Reminder schedule
 status: stable
-version: 1
+version: 3
 source: credit-and-collections-policy.md v4.0, sections 5.1–5.3
 owner: Rosa, Finance Manager
 approval: Rosa, Finance Manager, 26 December 2026
 effective_from: 2026-03-01
-stale_after: 2027-03-01
+stale_after: 2027-02-28
 audience: finance-team
 ---
 
@@ -32,5 +32,5 @@ Nothing is sent automatically; a person reads and sends every message (5.3).
 ## Version history
 
 - **v1 (26 December 2026):** Initial stable concept extracted from `credit-and-collections-policy.md` v4.0 (§5.1–5.3), approved by Rosa.
-- **v2 (test draft, rolled back):** Tested a 14-day reminder stage; rejected because it was not in Policy v4.0.
+- **v2 (test draft, rolled back):** Tested changing the 7-day reminder to **10 days**; rejected and rolled back to restore v1's Policy v4.0 schedule.
 - **v3 (test / restored to v1 rules):** Confirmed alignment with Policy v4.0 (7, 21, 35, 45, 60 days) with explicit missing-template fallback.
