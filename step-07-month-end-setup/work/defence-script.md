@@ -1,6 +1,6 @@
 # Project defence — Step 07 (Milestone 1), up to five minutes
 
-**Status:** script ready. The recording and its link are **user-supplied**; this file is not a substitute for the recorded video. Privacy check from `SUBMITTING.md`: only Copperleaf's fictional files, no private chats, no secrets, no real account details, one clean window, notifications off.
+**Status:** recorded and linked below. Privacy check from `SUBMITTING.md`: only Copperleaf's fictional files, no private chats, no secrets, no real account details, one clean window, notifications off.
 
 **Recording link:** `https://drive.google.com/file/d/1YKhNC7Ms0ObC0HzUJ3XOGyoFVMdsljr4/view?usp=drive_link`
 

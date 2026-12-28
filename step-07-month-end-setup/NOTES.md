@@ -8,7 +8,7 @@
 - `work/month-end/skill/copperleaf-month-end/SKILL.md` — run steps (read instructions, run script with run date, check totals, flag Needs a person, stop, never send).
 - `work/month-end/october-report.md` — final report after correction: total open **36,382.79**, 1–30 band **11,946.45**, unallocated **1,917.76**, disputed 1,084.06, 39 open invoices, Harbourline hold, final-notice stage INV-4161/INV-4141. Before correction kept as `october-report-before-correction.md` with step 02's totals (36,878.25; 12,441.91; 2,413.22).
 - `work/test-and-approval.md` — test by results against step 02, hold-list check against §4.1, correction diff, fresh-thread skill test (**simulated** by pasting the skill steps on the free route), Rosa's approval naming all four files and date.
-- `work/defence-script.md` — five-minute defence plan; the **recording link is user-supplied** and not yet recorded.
+- `work/defence-script.md` — five-minute defence plan; recording link added below.
 
 ## Four final-assessment questions
 
