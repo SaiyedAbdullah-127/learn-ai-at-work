@@ -4,14 +4,14 @@ For: Rosa, Finance Manager · Prepared: 2 November 2026 · Setup: Claude Desktop
 
 ## Where the work runs
 
-- Claude works in my local copy of the bootcamp fork, `D:\PROJECTS-DEV\learn-ai-at-work\learn-ai-at-work` (cloned from my GitHub fork and synced in GitHub Desktop), inside the Copperleaf project/thread for this step.
+- Claude works in my local copy of the bootcamp fork, `D:\PROJECTS-DEV\learn-ai-at-work\learn-ai-at-work` (cloned from my GitHub fork and synced in GitHub Desktop), using an ordinary chat with files attached on the free route (**simulated** desk setup).
 - The work runs on my computer while Claude Desktop is open. If a job is sent to a cloud session, it runs on a **borrowed desk** in the cloud that is cleared when the job ends — so anything worth keeping must be saved in this fork's step `work/` folder and committed in GitHub Desktop. Nothing is kept only in a chat.
 - On the free route there is no paid always-on scheduling: the weekly reminder instruction is run by hand at the time it would be scheduled, and the saved list says **simulated** at the top so nobody mistakes it for an unattended run.
 
 ## What it can reach
 
 - **Folder:** the local bootcamp fork folder only (`copperleaf/`, `assets/`, `docs/` and the `step-NN-*/work/` folders). It can read the files in this fork and write drafts into the current step's `work/` folder.
-- **Connectors:** none for customer work — no email, no Google Drive, no calendar, no bank or accounting connector is connected to this project. I removed/none enabled; the only access is the folder above.
+- **Connectors:** none enabled — no email, Google Drive, calendar, bank, or accounting connector is connected. Only the files I attach from the folder above are accessible.
 - **Web:** public web pages for reading reference only (for example the book's lessons); it cannot send, post or change anything through the web.
 - It cannot reach my whole computer, my inbox, Copperleaf's accounting system, or any customer's data beyond the fictional files in `copperleaf/`.
 
