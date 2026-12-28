@@ -2,7 +2,7 @@
 
 **Owner:** Rosa, Finance Manager (with Amira, Owner, for the bank policy).
 **Date:** 26 December 2026.
-**Re-check:** reviewed annually, or when a new use, data source or tool is added; next review 26 December 2027, by Rosa.
+**Re-check:** reviewed annually, or when a new use, data source or tool is added, or when a vendor changes its terms or a tool is discontinued; next review 26 December 2027, by Rosa.
 
 ## Uses
 
@@ -75,4 +75,4 @@ If a customer's bank details were pasted into an AI chat by mistake:
 
 ## Re-check
 
-This Governance Record is reviewed annually, or when a new use, data source or tool is added. Next review: 26 December 2027, by Rosa. Any change is recorded in the Role Contract's change log.
+This Governance Record is reviewed annually, or when a new use, data source or tool is added, or when a vendor changes its terms or a tool is discontinued. Next review: 26 December 2027, by Rosa. Any change is recorded in the Role Contract's change log.

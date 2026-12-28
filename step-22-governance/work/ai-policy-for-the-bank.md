@@ -6,7 +6,7 @@
 
 ## What Copperleaf uses AI for
 
-Copperleaf Supply uses AI to assist with accounts receivable work: matching payments to invoices, preparing aged-debt reports, drafting reminder lists and messages, summarising customer emails, and preparing packs for credit holds, credit notes and write-offs. AI prepares drafts only. Every output is checked by a person before it is used, and nothing is sent to a customer or to the bank without a named person's sign-off.
+Copperleaf Supply uses AI to assist with accounts receivable work: matching payments to invoices, preparing aged-debt reports, drafting reminder lists and messages, summarising customer emails, and preparing packs for credit holds, credit notes and write-offs. AI prepares drafts and summaries only; every output is checked by a person before it is used, and nothing is sent to a customer or to the bank without a named person's sign-off.
 
 ## What Copperleaf does not use AI for
 
@@ -14,7 +14,7 @@ Copperleaf does not use AI to make credit decisions, set credit limits, approve 
 
 ## What data may and may not go in
 
-Copperleaf's policy (section 10) sets the rules: AI tools may receive de-identified data (invoice numbers, amounts, dates, customer identifiers) through approved routes only. Customer contact names, phone numbers and email addresses are confidential. Bank details are never uploaded to an AI tool. No real personal data is used; Copperleaf's files are fictional or made up for training purposes.
+Copperleaf's policy (section 10) sets the rules: AI tools may receive de-identified data (invoice numbers, amounts, dates, customer identifiers) through approved routes only. Customer contact names, phone numbers and email addresses are confidential. Bank details are never uploaded to an AI tool. Copperleaf's receivables work uses its own business records; no customer personal data is shared with AI tools beyond de-identified data on approved routes (and all bootcamp files are fictional).
 
 ## Who checks AI work and who signs
 
