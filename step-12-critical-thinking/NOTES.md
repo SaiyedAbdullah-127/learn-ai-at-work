@@ -34,18 +34,7 @@ About 6 hours (reading, first draft, checkpoint, claims check, trap check, count
 
 ## Basic Concepts sample exam (taken on my own, without AI help)
 
-Saved record: `work/basic-concepts-exam-results.md`. Overall **84%**.
-
-| Exam domain | Sample exam score |
-| --- | --- |
-| Domain 1: Task Definition and Prompting | 83% |
-| Domain 2: Output Evaluation and Quality Control | 80% |
-| Domain 3: Capability, Model, and Context Selection | 85% |
-| Domain 4: Workflow Design and Integration | 90% |
-| Domain 5: Configuration and Knowledge Management | 80% |
-| Domain 6: Responsible Use, Data Protection, and Governance | 88% |
-
-All domains are 70 percent or better, so no section is required for re-reading; I will still re-read the sections on context and knowledge management before the exam.
+Saved screenshot: `work/basic-concepts-exam-results.jpg` (also `work/basic-concepts-exam-results.md`). Sat **Dec 19, 2026 11:14 PM**, time used **41:40**, 0 left blank. Raw score **26/35 (74%)**, scaled score **743/1000** (`TARGET MET · practice target 26 of 35`). Domains below 75%: **D1 (60%)**, **D3 (67%)**, and **D5** (below 75%); will revisit D1, D3, and D5 sections before Step 25.
 
 ## Check yourself — book round, done on my own without AI help
 
