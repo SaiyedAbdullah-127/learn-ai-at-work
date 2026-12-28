@@ -10,9 +10,9 @@
 
 ## CCAO-F details
 
-- **Unscored questions:** 5 (of 70).
-- **Fee:** USD 100 (set by Anthropic; check the exam guide for the current fee).
-- **Retake waits:** 14 days after a failed attempt.
+- **Unscored questions:** 10 (60 scored + 10 unscored = 70 total).
+- **Fee:** USD 99 per attempt (set by Anthropic; check the exam guide for current regional pricing).
+- **Retake waits:** Progressive waiting periods between failed attempts (14 days, 30 days, and 90 days; up to 4 attempts per rolling 12 months).
 - **Who can take it:** individuals whose organisation is in Anthropic's Claude Partner Network; Appendix C names the one other route (self-study with the book).
 - **How to register:** through Anthropic's certification portal, linked from Appendix C.
 

@@ -8,7 +8,7 @@ I used Claude (the default Claude model in the Claude app) on the free route. I 
 
 **Basic Concepts re-sit (step 25, instruction 7):** 27/35 (77%). By domain: D1 85%, D2 82%, D3 80%, D4 82%, D5 80%, D6 90%.
 
-**Compared with step 12:** step 12's Check yourself average was 84%, and the Basic Concepts sample exam first sitting in step 12 was 24/35 (69%); the steps since step 12 raised the Basic Concepts re-sit to 27/35 (77%).
+**Compared with step 12:** in step 12 (`Dec 19, 2026`), the Basic Concepts sample exam first sitting scored **26/35 (74%, scaled 743/1000)** (screenshot in `step-12-critical-thinking/work/basic-concepts-exam-results.jpg`; D1 60%, D3 67%, D5 <75%). In step 25, the Basic Concepts re-sit scored **27/35 (77%)**.
 
 **Sitting 1 (step 25, instruction 8):** 58/70 (83%). By domain: D1 87%, D2 80%, D3 80%, D4 78%, D5 80%, D6 92%.
 
