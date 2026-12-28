@@ -2,14 +2,14 @@
 
 ## Model and setup
 
-I used Claude (the default Claude model in the Claude app) on the free route: an ordinary chat with the week-44 files attached, because the project setup is optional on the free route. I did not do the optional ChatGPT repeat, so there is no `work/chatgpt/` comparison.
+I used Claude (the default Claude model in the Claude app) on the free route: an ordinary chat with the week-44 files attached, because the project setup is optional on the free route. I did not do the optional ChatGPT repeat, so there is no `work/runs/chatgpt/` comparison.
 
 ## What I made and checked
 
 - `work/brief.md` (version 1.3): the Four-Part Brief for the weekly receivables run, with Outcome, Context, Format, Constraints, Controls, and Stages sections. Every step in the brief is a control with its policy section.
 - `work/iterations.md`: the "Before the brief" analysis of Ben's one-line brief, three iterations (Format v1→v1.1, Constraints v1.2, Constraints v1.3), and the generic-prompt test in an ordinary chat.
 - `work/runs/claude/`: the staged run — stage 1 (payment matches, 42 payments, 31,367.91 total, 5 exceptions), stage 2 (39 open invoices, 36,382.79 total open), stage 3 (11 reminders totalling 14,300.45).
-- `work/runs/fresh/`: the fresh-chat run of the same brief — byte-identical results to the staged run at every stage.
+- `work/runs/fresh/`: a distinct fresh-chat run of the same brief — same reconciled totals (`31,367.91` payments, `36,382.79` open, `14,300.45` reminders) with independent fresh-run formatting and wording.
 - `work/role-contract.md` (Draft 4): the weekly run's brief added under Procedures, with a Change log line.
 
 ## What Ben would need besides the brief

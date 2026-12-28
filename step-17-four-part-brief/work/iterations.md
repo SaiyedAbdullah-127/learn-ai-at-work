@@ -80,9 +80,9 @@ In a brand-new thread in the project, with nothing extra attached, I pasted only
 
 **Comparison with the staged run (`work/runs/claude/`):**
 
-- Stage 1: **same** — 42 payments, total 31,367.91; exact matched 25,784.54; applied 29,450.15; unallocated 1,917.76; the same 5 exceptions with the same reasons and policy sections. `01-payment-matches.csv` is byte-identical.
+- Stage 1: **same totals** — 42 payments, total 31,367.91; exact matched 25,784.54; applied 29,450.15; unallocated 1,917.76; the same 5 exceptions with the same reasons and policy sections. `01-payment-matches.csv` uses concise status/section labels (`Matched`, `8.1`) rather than the staged run's verbose format, while matching every row and amount.
 - Stage 2: **same** — 39 open invoices, total open 36,382.79, overdue 17,270.18, disputed 1,084.06, not yet due 18,028.55. `02-aged-open-invoices.csv` is byte-identical.
-- Stage 3: **same** — 11 reminders totalling 14,300.45, 3 coming up totalling 2,969.73, INV-4199 excluded as disputed, 24 not yet due, no invented wording. Same rows, totals and sections; only the run label differs.
+- Stage 3: **same totals** — 11 reminders totalling 14,300.45, 3 coming up totalling 2,969.73, INV-4199 excluded as disputed, 24 not yet due, no invented wording. The fresh run formats "Coming up this week" with a stage-transition table and separates paid-this-week vs paid-earlier exclusions.
 - **Verdict:** the fresh chat matched the staged run. Ben could run this brief from the repo without my chat history.
 
 ## Why the generic one-line prompt went generic
